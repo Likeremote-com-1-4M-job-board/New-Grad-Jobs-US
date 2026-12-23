@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ **Business & Operations** · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-59 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+60 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -69,5 +69,6 @@
 | **Infineon** | Graduate - Production Planner | 🇺🇸 Leominster, MA | $65k–75k | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-production-planner-9723d99c?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Bask Health** | Commercial Operations Associate, Early Career | 🇺🇸 Remote | — | Remote | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/commercial-operations-associate-early-career-ead504cc?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Agilent<br>Technologies** | Online Technical Support Engineer -Campus Hire Program | 🇺🇸 United States | — | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/online-technical-support-engineer-campus-hire-program-7b67c0b2?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Aon** | Early Careers: Strategy Consulting Graduate | 🇺🇸 Chicago, IL | $63k–81k | On-site | Nov 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-strategy-consulting-graduate-54e799f6?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).

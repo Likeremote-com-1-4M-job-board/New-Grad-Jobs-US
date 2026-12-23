@@ -1,14 +1,14 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-23T18:53:32.144Z",
-		"hash": "191464b22f2bd558dc729d1f6d8f83b61947634b0e77b35c4080036e90d6d0f8",
-		"open_total": 1398,
+		"generated_at": "2026-12-23T22:59:12.215Z",
+		"hash": "93b14524a62b1d26428eb96ba3542b601ef41aa06d935f0d5b10202fcc271015",
+		"open_total": 1391,
 		"regions": {
 			"us": {
-				"feed_count": 1398,
+				"feed_count": 1391,
 				"listed": 1000,
-				"closed": 0
+				"closed": 3
 			}
 		}
 	},
@@ -2062,17 +2062,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "new-graduate-nurse-fresenius-medical-care-62e6a2ab",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate Nurse",
-					"city": "Louisville, KY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "healthcare"
-				},
-				{
 					"slug": "new-grad-registgered-nurse-rn-medsurg-float-pool-banner-health-22809cfa",
 					"company": "Banner Health",
 					"title": "New Grad Registgered Nurse RN MedSurg Float Pool",
@@ -2942,28 +2931,6 @@
 					"category": "operations"
 				},
 				{
-					"slug": "new-graduate-rn-fresenius-medical-care-73aa5afe",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate RN",
-					"city": "Las Cruces, NM",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-graduate-rn-fresenius-medical-care-1147e6fa",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate RN",
-					"city": "Prescott Valley, AZ",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "healthcare"
-				},
-				{
 					"slug": "new-grad-rn-acuity-adaptable-sisters-of-charity-of-a4150d12",
 					"company": "Sisters of Charity of Leavenworth Health System Inc",
 					"title": "New Grad RN Acuity Adaptable",
@@ -3190,6 +3157,39 @@
 					"city": "Macon, GA",
 					"country_code": "US",
 					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-14",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-grad-rn-resident-med-surg-cleveland-clinic-08ab355d",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN Resident - Med/Surg",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-14",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-to-practice-registered-nurse-rn-intermediate-4s-st-bon-secours-mercy-health-inc-36ad05fa",
+					"company": "Bon Secours Mercy Health Inc",
+					"title": "New to Practice Registered Nurse (RN) - Intermediate 4S - St. Elizabeth Youngstown Hospital",
+					"city": "Youngstown, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-14",
+					"category": "healthcare"
+				},
+				{
+					"slug": "registered-nurse-rn-new-to-practice-medical-surgical-bon-secours-mercy-health-inc-42254faf",
+					"company": "Bon Secours Mercy Health Inc",
+					"title": "Registered Nurse (RN) New to Practice - Medical Surgical Progressive Cardiac Care Unit (PCCu) 6SE - St. Elizabeth Youngstown Hospital",
+					"city": "Youngstown, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-14",
 					"category": "healthcare"
@@ -3644,39 +3644,6 @@
 					"salary": null,
 					"posted": "2026-12-14",
 					"category": "engineering"
-				},
-				{
-					"slug": "new-grad-rn-resident-med-surg-cleveland-clinic-08ab355d",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN Resident - Med/Surg",
-					"city": null,
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-14",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-to-practice-registered-nurse-rn-intermediate-4s-st-bon-secours-mercy-health-inc-36ad05fa",
-					"company": "Bon Secours Mercy Health Inc",
-					"title": "New to Practice Registered Nurse (RN) - Intermediate 4S - St. Elizabeth Youngstown Hospital",
-					"city": "Youngstown, OH",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-14",
-					"category": "healthcare"
-				},
-				{
-					"slug": "registered-nurse-rn-new-to-practice-medical-surgical-bon-secours-mercy-health-inc-42254faf",
-					"company": "Bon Secours Mercy Health Inc",
-					"title": "Registered Nurse (RN) New to Practice - Medical Surgical Progressive Cardiac Care Unit (PCCu) 6SE - St. Elizabeth Youngstown Hospital",
-					"city": "Youngstown, OH",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-14",
-					"category": "healthcare"
 				},
 				{
 					"slug": "graduate-development-program-engineer-asr-group-f6d83c77",
@@ -4867,6 +4834,39 @@
 					"category": "engineering"
 				},
 				{
+					"slug": "forward-deployed-engineer-aws-sde-early-career-us-gov-amazon-c64967d9",
+					"company": "Amazon",
+					"title": "Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$129,000",
+					"posted": "2026-12-09",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "forward-deployed-engineer-aws-sde-early-career-us-2027-amazon-8e3a0e9a",
+					"company": "Amazon",
+					"title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$129,000 – $148,400",
+					"posted": "2026-12-09",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "bryant-stratton-medical-assisting-students-graduates-trinity-health-f6698277",
+					"company": "Trinity Health",
+					"title": "Bryant & Stratton Medical Assisting Students & Graduates",
+					"city": "Albany, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-09",
+					"category": "healthcare"
+				},
+				{
 					"slug": "structural-engineer-in-training-eit-new-graduate-wiley-wilson-ba63c562",
 					"company": "Wiley|Wilson",
 					"title": "Structural Engineer-in-Training (EIT) - New Graduate",
@@ -5014,39 +5014,6 @@
 					"company": "Aurora Medical Group, Inc.",
 					"title": "New Grad Registered Nurse (RN - Post Surgical",
 					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-09",
-					"category": "healthcare"
-				},
-				{
-					"slug": "forward-deployed-engineer-aws-sde-early-career-us-gov-amazon-c64967d9",
-					"company": "Amazon",
-					"title": "Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$129,000",
-					"posted": "2026-12-09",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "forward-deployed-engineer-aws-sde-early-career-us-2027-amazon-8e3a0e9a",
-					"company": "Amazon",
-					"title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$129,000 – $148,400",
-					"posted": "2026-12-09",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "bryant-stratton-medical-assisting-students-graduates-trinity-health-f6698277",
-					"company": "Trinity Health",
-					"title": "Bryant & Stratton Medical Assisting Students & Graduates",
-					"city": "Albany, NY",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -6605,6 +6572,39 @@
 					"category": "marketing"
 				},
 				{
+					"slug": "early-career-business-analyst-gainwell-technologies-c2ab9dff",
+					"company": "Gainwell Technologies",
+					"title": "Early Career Business Analyst",
+					"city": "Any city, NY",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": "$47,500 – $67,900",
+					"posted": "2026-12-03",
+					"category": "other"
+				},
+				{
+					"slug": "graduate-engineer-structural-transmission-line-kansas-city-black-veatch-44e496ea",
+					"company": "Black & Veatch",
+					"title": "Graduate Engineer, Structural - Transmission Line (Kansas City)",
+					"city": "Overland Park, KS",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "engineering"
+				},
+				{
+					"slug": "field-service-engineer-new-college-graduate-teradyne-irvine-0ef79819",
+					"company": "Teradyne",
+					"title": "Field Service Engineer, New College Graduate (Teradyne, Irvine CA)",
+					"city": "Irvine, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$59,700 – $95,600",
+					"posted": "2026-12-03",
+					"category": "engineering"
+				},
+				{
 					"slug": "sports-chaplaincy-online-adjunct-graduate-school-of-divinity-liberty-university-80c925b2",
 					"company": "Liberty University",
 					"title": "Sports Chaplaincy Online Adjunct (Graduate) - School of Divinity",
@@ -6856,39 +6856,6 @@
 					"salary": null,
 					"posted": "2026-12-03",
 					"category": "marketing"
-				},
-				{
-					"slug": "early-career-business-analyst-gainwell-technologies-c2ab9dff",
-					"company": "Gainwell Technologies",
-					"title": "Early Career Business Analyst",
-					"city": "Any city, NY",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": "$47,500 – $67,900",
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
-					"slug": "graduate-engineer-structural-transmission-line-kansas-city-black-veatch-44e496ea",
-					"company": "Black & Veatch",
-					"title": "Graduate Engineer, Structural - Transmission Line (Kansas City)",
-					"city": "Overland Park, KS",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "engineering"
-				},
-				{
-					"slug": "field-service-engineer-new-college-graduate-teradyne-irvine-0ef79819",
-					"company": "Teradyne",
-					"title": "Field Service Engineer, New College Graduate (Teradyne, Irvine CA)",
-					"city": "Irvine, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$59,700 – $95,600",
-					"posted": "2026-12-03",
-					"category": "engineering"
 				},
 				{
 					"slug": "2027-graduate-space-systems-scientist-engineer-space-b5a21110",
@@ -8079,6 +8046,39 @@
 					"category": "other"
 				},
 				{
+					"slug": "cna-or-graduate-nursing-assistant-medical-services-4c819f48",
+					"company": "St. Charles Health System, Inc.",
+					"title": "CNA or Graduate Nursing Assistant Medical Services",
+					"city": "Bend, OR",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "healthcare"
+				},
+				{
+					"slug": "business-developer-sales-early-career-2027-amazon-shipping-a4d1c1e3",
+					"company": "Amazon",
+					"title": "Business Developer (Sales) - Early Career - 2027, Amazon Shipping",
+					"city": "Bellevue, WA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$80,700",
+					"posted": "2026-11-30",
+					"category": "marketing"
+				},
+				{
+					"slug": "registered-nurse-i-new-graduate-nicu-6ce3e95d",
+					"company": "Medical University Hospital Authority (MUHA)",
+					"title": "Registered Nurse I (New Graduate) - NICU",
+					"city": "Charleston",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "healthcare"
+				},
+				{
 					"slug": "business-development-rep-recent-college-grad-cc6d3160",
 					"company": "Parabit Systems",
 					"title": "Business Development Rep - Recent College Grad",
@@ -8305,39 +8305,6 @@
 					"city": "Roanoke, VA",
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "healthcare"
-				},
-				{
-					"slug": "cna-or-graduate-nursing-assistant-medical-services-4c819f48",
-					"company": "St. Charles Health System, Inc.",
-					"title": "CNA or Graduate Nursing Assistant Medical Services",
-					"city": "Bend, OR",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "healthcare"
-				},
-				{
-					"slug": "business-developer-sales-early-career-2027-amazon-shipping-a4d1c1e3",
-					"company": "Amazon",
-					"title": "Business Developer (Sales) - Early Career - 2027, Amazon Shipping",
-					"city": "Bellevue, WA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$80,700",
-					"posted": "2026-11-30",
-					"category": "marketing"
-				},
-				{
-					"slug": "registered-nurse-i-new-graduate-nicu-6ce3e95d",
-					"company": "Medical University Hospital Authority (MUHA)",
-					"title": "Registered Nurse I (New Graduate) - NICU",
-					"city": "Charleston",
-					"country_code": "US",
-					"work_mode": null,
 					"salary": null,
 					"posted": "2026-11-30",
 					"category": "healthcare"
@@ -11014,9 +10981,79 @@
 					"salary": null,
 					"posted": "2026-11-17",
 					"category": "engineering"
+				},
+				{
+					"slug": "2027-data-scientist-phd-early-career-safety-7ead0886",
+					"company": "Roblox",
+					"title": "[2027] Data Scientist - PhD Early Career - Safety",
+					"city": "San Mateo, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$185,860 – $221,380",
+					"posted": "2026-11-16",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "rn-graduate-pcu-nights-502cfc36",
+					"company": "Community Health Systems",
+					"title": "RN Graduate PCU Nights",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-16",
+					"category": "healthcare"
+				},
+				{
+					"slug": "early-careers-strategy-consulting-graduate-54e799f6",
+					"company": "Aon",
+					"title": "Early Careers: Strategy Consulting Graduate",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$63,000 – $80,500",
+					"posted": "2026-11-16",
+					"category": "operations"
 				}
 			],
-			"closed": []
+			"closed": [
+				{
+					"slug": "new-graduate-nurse-fresenius-medical-care-62e6a2ab",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate Nurse",
+					"city": "Louisville, KY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "healthcare",
+					"closed_at": "2026-12-23"
+				},
+				{
+					"slug": "new-graduate-rn-fresenius-medical-care-73aa5afe",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate RN",
+					"city": "Las Cruces, NM",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "healthcare",
+					"closed_at": "2026-12-23"
+				},
+				{
+					"slug": "new-graduate-rn-fresenius-medical-care-1147e6fa",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate RN",
+					"city": "Prescott Valley, AZ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "healthcare",
+					"closed_at": "2026-12-23"
+				}
+			]
 		}
 	}
 }
