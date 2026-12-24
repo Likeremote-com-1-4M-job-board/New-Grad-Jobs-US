@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ **Business & Operations** · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-60 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+59 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -69,6 +69,5 @@
 | **LexisNexis Risk<br>Solutions** | Aspire Graduate Law School Operations Specialist | 🇺🇸 United States | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/aspire-graduate-law-school-operations-specialist-c6947dc6?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **CAMBA** | Law Graduate, Camba Legal Services Housing Unit (Fall 2027) | 🇺🇸 United States | — | On-site | Nov 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/law-graduate-camba-legal-services-housing-unit-fall-2027-fe698c31?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **GF USLLC** | Tapeout Operations Engineer (2027 New College Graduate) | 🇺🇸 United States | — | On-site | Nov 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tapeout-operations-engineer-2027-new-college-graduate-e35f7812?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
-| **Infineon** | Graduate - Production Planner | 🇺🇸 Leominster, MA | $65k–75k | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-production-planner-9723d99c?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).

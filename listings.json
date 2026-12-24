@@ -1,20 +1,152 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-24T13:56:20.037Z",
-		"hash": "7aa41868135824dfda72434c7dfb387ecc15e5b865bbcff7eacbabbb84cae04a",
-		"open_total": 1412,
+		"generated_at": "2026-12-24T22:58:20.518Z",
+		"hash": "496eb2a932c11f942be123d06384312af0b1697565d12396b8d3d55507c1244f",
+		"open_total": 1417,
 		"regions": {
 			"us": {
-				"feed_count": 1412,
+				"feed_count": 1417,
 				"listed": 1000,
-				"closed": 28
+				"closed": 36
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "new-grad-registered-nurse-bariatrics-ascension-b28d509f",
+					"company": "Ascension",
+					"title": "New Grad Registered Nurse Bariatrics",
+					"city": "Jacksonville, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-graduate-lpn-nurse-residency-program-st-paul-bayada-home-health-care-8ee94384",
+					"company": "BAYADA Home Health Care",
+					"title": "New Graduate LPN | Nurse Residency Program | St. Paul",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$25 – $27",
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-grad-lpn-nurse-residency-in-minneapolis-bayada-home-health-care-321e7af0",
+					"company": "BAYADA Home Health Care",
+					"title": "New Grad LPN - Nurse Residency in Minneapolis",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$25 – $27",
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "rn-nurse-residency-program-new-grad-minneapolis-bayada-home-health-care-846f7675",
+					"company": "BAYADA Home Health Care",
+					"title": "RN Nurse Residency Program | New Grad | Minneapolis",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$35 – $37",
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "registered-nurse-rn-new-grad-residency-st-paul-bayada-home-health-care-0370b5de",
+					"company": "BAYADA Home Health Care",
+					"title": "Registered Nurse | RN New Grad Residency | St. Paul",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$35 – $37",
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "lpn-nurse-residency-program-bayada-home-health-care-c90efda8",
+					"company": "BAYADA Home Health Care",
+					"title": "LPN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "lpn-nurse-residency-program-bayada-home-health-care-763dcf32",
+					"company": "BAYADA Home Health Care",
+					"title": "LPN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "lpn-nurse-residency-program-bayada-home-health-care-043982d0",
+					"company": "BAYADA Home Health Care",
+					"title": "LPN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "rn-nurse-residency-program-bayada-home-health-care-49f1141f",
+					"company": "BAYADA Home Health Care",
+					"title": "RN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "rn-nurse-residency-program-bayada-home-health-care-dd035b5a",
+					"company": "BAYADA Home Health Care",
+					"title": "RN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "rn-nurse-residency-program-bayada-home-health-care-05da6447",
+					"company": "BAYADA Home Health Care",
+					"title": "RN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "healthcare"
+				},
+				{
+					"slug": "software-development-engineer-machine-learning-automated-amazon-02f29ce9",
+					"company": "Amazon",
+					"title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$129,000",
+					"posted": "2026-12-24",
+					"category": "software-engineering"
+				},
 				{
 					"slug": "ai-fde-forward-deployed-engineer-master-s-phd-new-grad-2027-databricks-4173f175",
 					"company": "Databricks",
@@ -3173,6 +3305,50 @@
 					"category": "healthcare"
 				},
 				{
+					"slug": "mechanical-or-electrical-engineer-estimator-new-graduate-je-dunn-construction-446e6408",
+					"company": "JE Dunn Construction",
+					"title": "Mechanical or Electrical Engineer Estimator- New Graduate",
+					"city": "Kansas City, MO",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "engineering"
+				},
+				{
+					"slug": "ashbyhq-com-cowboyspace-9adb0951-4795-4574-a486-236beb92bf48-d3160ec5",
+					"company": "Cowboy Space",
+					"title": "Turbomachinery Engineer - Early Career",
+					"city": "Kent, WA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "engineering"
+				},
+				{
+					"slug": "enter-rn-acute-care-neurology-and-cardiac-telemetry-334418-1-057b6aed",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN – Acute Care Neurology and Cardiac Telemetry",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "healthcare"
+				},
+				{
+					"slug": "ms-december-nurse-graduate-mississippi-burn-center-r00053880-d1908dab",
+					"company": "University of Mississippi Medical Center",
+					"title": "December Nurse Graduate - Mississippi Burn Center",
+					"city": "Jackson, MS",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "healthcare"
+				},
+				{
 					"slug": "clinical-dietitian-senior-cc942f9e",
 					"company": "ThedaCare, Inc.",
 					"title": "Clinical Dietitian - Inpatient - New Grads Welcome to Apply!",
@@ -3303,50 +3479,6 @@
 					"salary": null,
 					"posted": "2026-12-15",
 					"category": "other"
-				},
-				{
-					"slug": "mechanical-or-electrical-engineer-estimator-new-graduate-je-dunn-construction-446e6408",
-					"company": "JE Dunn Construction",
-					"title": "Mechanical or Electrical Engineer Estimator- New Graduate",
-					"city": "Kansas City, MO",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "engineering"
-				},
-				{
-					"slug": "ashbyhq-com-cowboyspace-9adb0951-4795-4574-a486-236beb92bf48-d3160ec5",
-					"company": "Cowboy Space",
-					"title": "Turbomachinery Engineer - Early Career",
-					"city": "Kent, WA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "engineering"
-				},
-				{
-					"slug": "enter-rn-acute-care-neurology-and-cardiac-telemetry-334418-1-057b6aed",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN – Acute Care Neurology and Cardiac Telemetry",
-					"city": null,
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "healthcare"
-				},
-				{
-					"slug": "ms-december-nurse-graduate-mississippi-burn-center-r00053880-d1908dab",
-					"company": "University of Mississippi Medical Center",
-					"title": "December Nurse Graduate - Mississippi Burn Center",
-					"city": "Jackson, MS",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "healthcare"
 				},
 				{
 					"slug": "graduate-program-of-stellantis-supplier-quality-6fb4e652",
@@ -4757,6 +4889,127 @@
 					"category": "other"
 				},
 				{
+					"slug": "outpatient-physical-therapist-full-time-and-part-time-new-tufts-medical-center-98177327",
+					"company": "Tufts Medical Center Physicians Organization, Inc.",
+					"title": "Outpatient Physical Therapist, Full Time and Part Time- New Grads Welcome to Apply!",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "healthcare"
+				},
+				{
+					"slug": "digital-ic-design-engineer-early-career-marvell-2cf80670",
+					"company": "Marvell",
+					"title": "Digital IC Design Engineer - Early Career",
+					"city": "Westborough, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "engineering"
+				},
+				{
+					"slug": "client-service-associate-new-college-graduate-2027-ceritypartners-7414d3b8",
+					"company": "Cerity Partners",
+					"title": "Client Service Associate | New College Graduate 2027",
+					"city": "Albany",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "operations"
+				},
+				{
+					"slug": "research-scientist-advanced-packaging-phd-new-college-grad-nvidia-df6f993f",
+					"company": "Nvidia",
+					"title": "Research Scientist, Advanced Packaging - PhD New College Grad 2027",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "other"
+				},
+				{
+					"slug": "forward-deploy-engineer-model-inference-new-graduate-27-parasail-4c1d979b",
+					"company": "Parasail",
+					"title": "Forward Deploy Engineer, Model Inference (New Graduate '27)",
+					"city": "San Mateo, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "engineering"
+				},
+				{
+					"slug": "embedded-software-engineer-bachelor-s-level-early-career-seagate-technology-8244ba59",
+					"company": "Seagate Technology",
+					"title": "Embedded Software Engineer (Bachelor's Level, Early Career)",
+					"city": "Longmont, CO",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$72,571 – $103,784",
+					"posted": "2026-12-10",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "electrical-engineering-new-grad-cleveland-oh-imeg-d0d372e6",
+					"company": "IMEG",
+					"title": "Electrical Engineering New Grad | Cleveland, OH",
+					"city": "Cleveland, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "engineering"
+				},
+				{
+					"slug": "ce-available-new-grad-nurses-welcome-to-apply-r25-0000002448-60a54459",
+					"company": "Kaweah Delta Health Care District",
+					"title": "Registered Nurse- M/S Renal 4N: Full Time Night and Day Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurs…",
+					"city": "Visalia, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "healthcare"
+				},
+				{
+					"slug": "member-experience-new-grad-6392cad6",
+					"company": "Base Power",
+					"title": "Member Experience (New Grad)",
+					"city": "Austin, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "operations"
+				},
+				{
+					"slug": "new-grad-rn-resident-icu-befd5665",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN Resident - ICU",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "healthcare"
+				},
+				{
+					"slug": "rn-helen-devos-acute-care-new-grad-float-pool-b266a416",
+					"company": "Corewell Health Corporate",
+					"title": "RN Helen DeVos Acute Care New Grad Float Pool",
+					"city": "Grand Rapids, MI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "healthcare"
+				},
+				{
 					"slug": "energy-and-commodities-trainee-broker-graduate-program-2026-7363a23f",
 					"company": "TP ICAP Americas Holdings Inc.",
 					"title": "Energy and Commodities Trainee Broker Graduate Program 2027",
@@ -4871,138 +5124,6 @@
 					"company": "HM Life Insurance Company",
 					"title": "RN - Operating Room (NEW GRAD) Jefferson",
 					"city": "Jefferson Hills, PA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "healthcare"
-				},
-				{
-					"slug": "outpatient-physical-therapist-full-time-and-part-time-new-tufts-medical-center-98177327",
-					"company": "Tufts Medical Center Physicians Organization, Inc.",
-					"title": "Outpatient Physical Therapist, Full Time and Part Time- New Grads Welcome to Apply!",
-					"city": null,
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "healthcare"
-				},
-				{
-					"slug": "digital-ic-design-engineer-early-career-marvell-2cf80670",
-					"company": "Marvell",
-					"title": "Digital IC Design Engineer - Early Career",
-					"city": "Westborough, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "engineering"
-				},
-				{
-					"slug": "client-service-associate-new-college-graduate-2027-ceritypartners-7414d3b8",
-					"company": "Cerity Partners",
-					"title": "Client Service Associate | New College Graduate 2027",
-					"city": "Albany",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "operations"
-				},
-				{
-					"slug": "research-scientist-advanced-packaging-phd-new-college-grad-nvidia-df6f993f",
-					"company": "Nvidia",
-					"title": "Research Scientist, Advanced Packaging - PhD New College Grad 2027",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "other"
-				},
-				{
-					"slug": "forward-deployed-software-engineer-early-career-agentdynamics-43246230",
-					"company": "AgentDynamics",
-					"title": "Forward Deployed Software Engineer (Early Career)",
-					"city": "San Francisco, CA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "forward-deploy-engineer-model-inference-new-graduate-27-parasail-4c1d979b",
-					"company": "Parasail",
-					"title": "Forward Deploy Engineer, Model Inference (New Graduate '27)",
-					"city": "San Mateo, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "engineering"
-				},
-				{
-					"slug": "embedded-software-engineer-bachelor-s-level-early-career-seagate-technology-8244ba59",
-					"company": "Seagate Technology",
-					"title": "Embedded Software Engineer (Bachelor's Level, Early Career)",
-					"city": "Longmont, CO",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$72,571 – $103,784",
-					"posted": "2026-12-10",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "electrical-engineering-new-grad-cleveland-oh-imeg-d0d372e6",
-					"company": "IMEG",
-					"title": "Electrical Engineering New Grad | Cleveland, OH",
-					"city": "Cleveland, OH",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "engineering"
-				},
-				{
-					"slug": "ce-available-new-grad-nurses-welcome-to-apply-r25-0000002448-60a54459",
-					"company": "Kaweah Delta Health Care District",
-					"title": "Registered Nurse- M/S Renal 4N: Full Time Night and Day Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurs…",
-					"city": "Visalia, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "healthcare"
-				},
-				{
-					"slug": "member-experience-new-grad-6392cad6",
-					"company": "Base Power",
-					"title": "Member Experience (New Grad)",
-					"city": "Austin, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "operations"
-				},
-				{
-					"slug": "new-grad-rn-resident-icu-befd5665",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN Resident - ICU",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "healthcare"
-				},
-				{
-					"slug": "rn-helen-devos-acute-care-new-grad-float-pool-b266a416",
-					"company": "Corewell Health Corporate",
-					"title": "RN Helen DeVos Acute Care New Grad Float Pool",
-					"city": "Grand Rapids, MI",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -6429,127 +6550,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "new-graduate-nurse-583e319e",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate Nurse",
-					"city": "West Columbia, SC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-graduate-nurse-670426d9",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate Nurse",
-					"city": "Greensboro, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "graduate-nurse-neuro-icu-allegheny-general-98827813",
-					"company": "HM Life Insurance Company",
-					"title": "Graduate Nurse Neuro ICU, Allegheny General",
-					"city": "Pittsburgh, PA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "graduate-nurse-registered-nurse-rn-ca27dad2",
-					"company": "SSM Health Businesses",
-					"title": "Graduate Nurse- Registered Nurse (RN)",
-					"city": "OK",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-grad-rn-resident-cardiovascular-high-acuity-stepdown-fda54c9c",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN Resident - Cardiovascular High Acuity Stepdown Unit",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-grad-rn-resident-cardiovascular-stepdown-e9f6a345",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN Resident - Cardiovascular Stepdown",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-grad-rn-resident-gastroenterology-hepatology-6c625282",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN Resident - Gastroenterology/Hepatology",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "software-engineer-av-hil-platform-and-services-early-career-939884b7",
-					"company": "GMICA",
-					"title": "Software Engineer AV HIL Platform and Services (Early Career)",
-					"city": "Sunnyvale, CA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "rn-graduate-registered-nurse-geisinger-wyoming-valley-wilkes-7f7a1e2b",
-					"company": "GMC Geisinger Medical Center",
-					"title": "RN - Graduate Registered Nurse (Geisinger Wyoming Valley, Wilkes-Barre)",
-					"city": "Wilkes-Barre, PA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "rn-graduate-registered-nurse-geisinger-community-medical-a66149a4",
-					"company": "GMC Geisinger Medical Center",
-					"title": "RN - Graduate Registered Nurse (Geisinger Community Medical Center, Scranton)",
-					"city": "Scranton, PA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "technology-development-engineer-ultra-low-power-ulp-cmos-1826da03",
-					"company": "GF USLLC",
-					"title": "Technology Development Engineer, Ultra-Low Power (ULP) CMOS (2026 New College Graduate)",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "engineering"
-				},
-				{
 					"slug": "registered-nurse-rn-short-term-rehab-sign-on-bonus-new-grads-04af515c",
 					"company": "ThedaCare, Inc.",
 					"title": "Registered Nurse (RN) – Short-Term Rehab - Sign On Bonus - New Grads Welcome",
@@ -6726,6 +6726,127 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "new-graduate-nurse-583e319e",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate Nurse",
+					"city": "West Columbia, SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-graduate-nurse-670426d9",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate Nurse",
+					"city": "Greensboro, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-neuro-icu-allegheny-general-98827813",
+					"company": "HM Life Insurance Company",
+					"title": "Graduate Nurse Neuro ICU, Allegheny General",
+					"city": "Pittsburgh, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-registered-nurse-rn-ca27dad2",
+					"company": "SSM Health Businesses",
+					"title": "Graduate Nurse- Registered Nurse (RN)",
+					"city": "OK",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-grad-rn-resident-cardiovascular-high-acuity-stepdown-fda54c9c",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN Resident - Cardiovascular High Acuity Stepdown Unit",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-grad-rn-resident-cardiovascular-stepdown-e9f6a345",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN Resident - Cardiovascular Stepdown",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-grad-rn-resident-gastroenterology-hepatology-6c625282",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN Resident - Gastroenterology/Hepatology",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "software-engineer-av-hil-platform-and-services-early-career-939884b7",
+					"company": "GMICA",
+					"title": "Software Engineer AV HIL Platform and Services (Early Career)",
+					"city": "Sunnyvale, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "rn-graduate-registered-nurse-geisinger-wyoming-valley-wilkes-7f7a1e2b",
+					"company": "GMC Geisinger Medical Center",
+					"title": "RN - Graduate Registered Nurse (Geisinger Wyoming Valley, Wilkes-Barre)",
+					"city": "Wilkes-Barre, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "rn-graduate-registered-nurse-geisinger-community-medical-a66149a4",
+					"company": "GMC Geisinger Medical Center",
+					"title": "RN - Graduate Registered Nurse (Geisinger Community Medical Center, Scranton)",
+					"city": "Scranton, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "technology-development-engineer-ultra-low-power-ulp-cmos-1826da03",
+					"company": "GF USLLC",
+					"title": "Technology Development Engineer, Ultra-Low Power (ULP) CMOS (2026 New College Graduate)",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "engineering"
+				},
+				{
 					"slug": "early-career-engineer-vehicle-compatibility-7514f5f1",
 					"company": "Rivian",
 					"title": "Early Career - Engineer, Vehicle Compatibility",
@@ -6752,72 +6873,6 @@
 					"company": "Community Health Systems",
 					"title": "RN Graduate Med/Surg Nights",
 					"city": "Durant, OK",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "healthcare"
-				},
-				{
-					"slug": "rn-nurse-residency-program-new-grad-minneapolis-7acbe0ef",
-					"company": "BAYADA Home Health Care",
-					"title": "RN Nurse Residency Program | New Grad | Minneapolis",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$35 – $37",
-					"posted": "2026-12-03",
-					"category": "healthcare"
-				},
-				{
-					"slug": "registered-nurse-rn-new-grad-residency-st-paul-32241041",
-					"company": "BAYADA Home Health Care",
-					"title": "Registered Nurse | RN New Grad Residency | St. Paul",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$35 – $37",
-					"posted": "2026-12-03",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-graduate-lpn-nurse-residency-program-st-paul-a6419af6",
-					"company": "BAYADA Home Health Care",
-					"title": "New Graduate LPN | Nurse Residency Program | St. Paul",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$25 – $27",
-					"posted": "2026-12-03",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-grad-lpn-nurse-residency-in-minneapolis-b663cf63",
-					"company": "BAYADA Home Health Care",
-					"title": "New Grad LPN - Nurse Residency in Minneapolis",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$25 – $27",
-					"posted": "2026-12-03",
-					"category": "healthcare"
-				},
-				{
-					"slug": "rn-nurse-residency-program-12490436",
-					"company": "BAYADA Home Health Care",
-					"title": "RN Nurse Residency Program",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "healthcare"
-				},
-				{
-					"slug": "lpn-nurse-residency-program-2c18dd3b",
-					"company": "BAYADA Home Health Care",
-					"title": "LPN Nurse Residency Program",
-					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -7320,17 +7375,6 @@
 					"category": "marketing"
 				},
 				{
-					"slug": "cord-nc-new-graduate-registered-nurse-rn-observation-r272191-302f3f6c",
-					"company": "Aurora Medical Group, Inc.",
-					"title": "New Graduate Registered Nurse (RN) - Observation",
-					"city": "Concord, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-02",
-					"category": "healthcare"
-				},
-				{
 					"slug": "aerodynamics-engineer-early-career-7c2771ef",
 					"company": "Astro Mechanica",
 					"title": "Aerodynamics Engineer (Early Career)",
@@ -7505,6 +7549,17 @@
 					"salary": "$66,500 – $106,400",
 					"posted": "2026-12-02",
 					"category": "operations"
+				},
+				{
+					"slug": "product-application-marketing-engineer-early-career-epiroc-5a50480a",
+					"company": "Epiroc",
+					"title": "Product Application & Marketing Engineer (Early Career Rotational Development Program)",
+					"city": "Broomfield, CO",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "marketing"
 				},
 				{
 					"slug": "embedded-software-engineer-university-graduate-2027-c9516409",
@@ -8233,6 +8288,28 @@
 					"category": "engineering"
 				},
 				{
+					"slug": "graduate-engineer-structural-transmission-line-east-region-black-veatch-fc1d56e4",
+					"company": "Black & Veatch",
+					"title": "Graduate Engineer, Structural - Transmission Line (East Region)",
+					"city": "Cary, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "engineering"
+				},
+				{
+					"slug": "graduate-engineer-structural-substation-black-veatch-f3e45c51",
+					"company": "Black & Veatch",
+					"title": "Graduate Engineer, Structural - Substation",
+					"city": "Overland Park, KS",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "engineering"
+				},
+				{
 					"slug": "graduate-engineer-structural-water-black-veatch-6266d652",
 					"company": "Black & Veatch",
 					"title": "Graduate Engineer, Structural - Water",
@@ -8262,28 +8339,6 @@
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": "$80,000 – $91,343",
-					"posted": "2026-11-30",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-engineer-structural-transmission-line-east-region-black-veatch-fc1d56e4",
-					"company": "Black & Veatch",
-					"title": "Graduate Engineer, Structural - Transmission Line (East Region)",
-					"city": "Cary, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-engineer-structural-substation-black-veatch-f3e45c51",
-					"company": "Black & Veatch",
-					"title": "Graduate Engineer, Structural - Substation",
-					"city": "Overland Park, KS",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
 					"posted": "2026-11-30",
 					"category": "engineering"
 				},
@@ -10959,64 +11014,105 @@
 					"salary": "$96,000 – $106,000",
 					"posted": "2026-11-17",
 					"category": "engineering"
-				},
-				{
-					"slug": "graduate-sales-development-representative-nyc-4b1ea074",
-					"company": "Pugpig",
-					"title": "Graduate Sales Development Representative (NYC)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$50,000 – $60,000 / year",
-					"posted": "2026-11-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "early-career-environmental-engineer-426b9ff5",
-					"company": "WSP",
-					"title": "Early Career Environmental Engineer",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$72,700 – $100,000",
-					"posted": "2026-11-17",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-production-planner-9723d99c",
-					"company": "Infineon",
-					"title": "Graduate - Production Planner",
-					"city": "Leominster, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$65,000 – $75,000",
-					"posted": "2026-11-17",
-					"category": "operations"
-				},
-				{
-					"slug": "business-development-representative-new-grad-4cac06fa",
-					"company": "Bask Health",
-					"title": "Business Development Representative, New Grad",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-11-17",
-					"category": "marketing"
-				},
-				{
-					"slug": "associate-solutions-engineer-new-grad-5af4d4f5",
-					"company": "Bask Health",
-					"title": "Associate Solutions Engineer, New Grad",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-11-17",
-					"category": "marketing"
 				}
 			],
 			"closed": [
+				{
+					"slug": "forward-deployed-software-engineer-early-career-agentdynamics-43246230",
+					"company": "AgentDynamics",
+					"title": "Forward Deployed Software Engineer (Early Career)",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "software-engineering",
+					"closed_at": "2026-12-24"
+				},
+				{
+					"slug": "rn-nurse-residency-program-new-grad-minneapolis-7acbe0ef",
+					"company": "BAYADA Home Health Care",
+					"title": "RN Nurse Residency Program | New Grad | Minneapolis",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$35 – $37",
+					"posted": "2026-12-03",
+					"category": "healthcare",
+					"closed_at": "2026-12-24"
+				},
+				{
+					"slug": "registered-nurse-rn-new-grad-residency-st-paul-32241041",
+					"company": "BAYADA Home Health Care",
+					"title": "Registered Nurse | RN New Grad Residency | St. Paul",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$35 – $37",
+					"posted": "2026-12-03",
+					"category": "healthcare",
+					"closed_at": "2026-12-24"
+				},
+				{
+					"slug": "new-graduate-lpn-nurse-residency-program-st-paul-a6419af6",
+					"company": "BAYADA Home Health Care",
+					"title": "New Graduate LPN | Nurse Residency Program | St. Paul",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$25 – $27",
+					"posted": "2026-12-03",
+					"category": "healthcare",
+					"closed_at": "2026-12-24"
+				},
+				{
+					"slug": "new-grad-lpn-nurse-residency-in-minneapolis-b663cf63",
+					"company": "BAYADA Home Health Care",
+					"title": "New Grad LPN - Nurse Residency in Minneapolis",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$25 – $27",
+					"posted": "2026-12-03",
+					"category": "healthcare",
+					"closed_at": "2026-12-24"
+				},
+				{
+					"slug": "rn-nurse-residency-program-12490436",
+					"company": "BAYADA Home Health Care",
+					"title": "RN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "healthcare",
+					"closed_at": "2026-12-24"
+				},
+				{
+					"slug": "lpn-nurse-residency-program-2c18dd3b",
+					"company": "BAYADA Home Health Care",
+					"title": "LPN Nurse Residency Program",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "healthcare",
+					"closed_at": "2026-12-24"
+				},
+				{
+					"slug": "cord-nc-new-graduate-registered-nurse-rn-observation-r272191-302f3f6c",
+					"company": "Aurora Medical Group, Inc.",
+					"title": "New Graduate Registered Nurse (RN) - Observation",
+					"city": "Concord, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "healthcare",
+					"closed_at": "2026-12-24"
+				},
 				{
 					"slug": "ob-saint-joseph-hospital-full-time-night-new-grad-rn-r178675-01a0889a",
 					"company": "Sisters of Charity of Leavenworth Health System Inc",
