@@ -4,14 +4,15 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ **Business & Operations** · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-59 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+60 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Regal Beloit<br>(Changzhou) Co.,<br>Ltd** | 🆕 Operations Management Early Career Rotational Program Associate | 🇺🇸 Downers Grove, IL | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/gement-early-career-rotational-program-associate-r26-04607-1-01a07e9e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
-| **Croda** | 🆕 Graduate Development Program-Operations and Engineering | 🇺🇸 Mill Hall, PA | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-development-program-operations-and-engineering-croda-17ca1228?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Cerity Partners** | 🆕 Client Service Associate \| New College Graduate 2027 | 🇺🇸 Norfolk, VA | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/client-service-associate-new-college-graduate-2027-cerity-partners-33180d56?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Regal Beloit<br>(Changzhou) Co.,<br>Ltd** | Operations Management Early Career Rotational Program Associate | 🇺🇸 Downers Grove, IL | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/gement-early-career-rotational-program-associate-r26-04607-1-01a07e9e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Croda** | Graduate Development Program-Operations and Engineering | 🇺🇸 Mill Hall, PA | — | On-site | Dec 23 | 🔒 |
 | **The<br>Toronto-Dominion<br>Bank (Canada)** | Specialized HR Manager - Graduate Leadership Program | 🇺🇸 Mount Laurel, NJ | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/specialized-hr-manager-graduate-leadership-prgram-e351fd66?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Sterne Kessler** | Utility Patent Paralegal (Open to recent and soon-to-be college graduates) | 🇺🇸 Washington, DC | $60k | Hybrid | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/utility-patent-paralegal-open-to-recent-and-soon-to-be-sterne-kessler-f7fa6823?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **WSP** | Early Careers Assistant Acoustic Consultant | 🇺🇸 Arlington, VA | $73k–95k | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-assistant-acoustic-consultant-wsp-88d5f549?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
@@ -69,5 +70,6 @@
 | **LexisNexis Risk<br>Solutions** | Aspire Graduate Law School Operations Specialist | 🇺🇸 United States | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/aspire-graduate-law-school-operations-specialist-c6947dc6?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **CAMBA** | Law Graduate, Camba Legal Services Housing Unit (Fall 2027) | 🇺🇸 United States | — | On-site | Nov 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/law-graduate-camba-legal-services-housing-unit-fall-2027-fe698c31?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **GF USLLC** | Tapeout Operations Engineer (2027 New College Graduate) | 🇺🇸 United States | — | On-site | Nov 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tapeout-operations-engineer-2027-new-college-graduate-e35f7812?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Infineon** | Graduate - Production Planner | 🇺🇸 Leominster, MA | $65k–75k | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-production-planner-9723d99c?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).

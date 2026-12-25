@@ -4,15 +4,15 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 **Marketing, Sales & Design** · 🗂 [Other](README-Other.md)
 
-36 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+38 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **1580 Micron Memory<br>Taiwan Co.** | 🆕 New College Grad - Thin Films Fab Equipment Engineer | 🇺🇸 Manassas, VA | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-college-grad-thin-films-fab-equipment-engineer-1580-micron-memory-taiwan-co-2eb13cb3?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **1580 Micron Memory<br>Taiwan Co.** | New College Grad - Thin Films Fab Equipment Engineer | 🇺🇸 Manassas, VA | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-college-grad-thin-films-fab-equipment-engineer-1580-micron-memory-taiwan-co-2eb13cb3?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Fooda** | 2026 NEW GRAD: Sales Development Representative | 🇺🇸 Chicago, IL | — | Hybrid | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2026-new-grad-sales-development-representative-fooda-448da021?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
-| **Croda** | Graduate Development Program-Technical Marketing, Life Sciences | 🇺🇸 Plainsboro, NJ | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-development-program-technical-marketing-life-croda-ac615ed2?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Croda** | Graduate Development Program-Technical Marketing, Life Sciences | 🇺🇸 Plainsboro, NJ | — | On-site | Dec 22 | 🔒 |
 | **Applied Materials** | Product Marketing New College Grad - Masters Degree (Santa Clara, CA) | 🇺🇸 Santa Clara, CA | $101k–139k | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/product-marketing-new-college-grad-masters-degree-santa-b5bf307b?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **HPE** | Associate Sales Engineer Graduate | 🇺🇸 Spring, TX | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/associate-sales-engineer-graduate-ef00bfc4?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **WorkRamp** | Sales Development Representative \| New Grad | 🇺🇸 United States | $68k–105k | Hybrid | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/sales-development-representative-new-grad-workramp-8298bdea?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
@@ -46,5 +46,8 @@
 | **Adobe** | 2027 University Graduate - Sales Strategy &amp; Operations Manager | 🇺🇸 San Jose, CA | — | On-site | Nov 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-university-graduate-sales-strategy-operations-manager-edace1af?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Infineon** | Graduate – Product Marketing Engineer | 🇺🇸 United States | $75k–97k | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-product-marketing-engineer-c62a193d?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Rutland Water<br>Cycling Limited** | Early Career Level Graphic Designer | 🇺🇸 United States | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-career-level-graphic-designer-0b87f8d5?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Pugpig** | Graduate Sales Development Representative (NYC) | 🇺🇸 United States | $50k–60k/yr | Hybrid | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-sales-development-representative-nyc-4b1ea074?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Bask Health** | Business Development Representative, New Grad | 🇺🇸 Remote | — | Remote | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/business-development-representative-new-grad-4cac06fa?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Bask Health** | Associate Solutions Engineer, New Grad | 🇺🇸 Remote | — | Remote | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/associate-solutions-engineer-new-grad-5af4d4f5?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).
