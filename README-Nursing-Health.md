@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 **Nursing & Health** · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-395 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+396 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -402,6 +402,7 @@
 | **Community Health<br>Systems** | RN - New Grad | 🇺🇸 United States | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/rn-new-grad-b125a17e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Community Health<br>Systems** | RN New Grad February Cohort | 🇺🇸 United States | $5k–20k | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/rn-new-grad-february-cohort-a2c35506?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Exceed Medical** | New Grad Critical Care Nurse Practitioner or Physician Assistant | 🇺🇸 United States | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-grad-critical-care-nurse-practitioner-or-physician-7564e398?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Aon** | Early Careers: Health Specialist | 🇺🇸 United States | $63k–81k | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-health-specialist-999eb86c?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Community Health<br>Systems** | RN Graduate-Emergency Room | 🇺🇸 United States | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/rn-graduate-emergency-room-39804a00?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Bon Secours Mercy<br>Health Inc** | New Grad Registered Nurse (RN) - Medical Telemetry Unit - The Jewish Hospital | 🇺🇸 United States | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/nurse-rn-medical-telemetry-unit-the-jewish-hospital-r283128-697b8362?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **HM Life Insurance<br>Company** | RN - Tele/Med Surg (New Grad) Canonsburg | 🇺🇸 United States | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/rn-tele-med-surg-new-grad-canonsburg-8ba66cd7?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |

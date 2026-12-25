@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 **Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-302 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+300 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -290,7 +290,6 @@
 | **Anduril Industries** | RF Integration Systems Engineer, Early Career | 🇺🇸 Costa Mesa, CA | $117k–150k | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/rf-integration-systems-engineer-early-career-751f7b4c?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Anduril Industries** | Mission Systems Engineer, Early Career | 🇺🇸 Costa Mesa, CA | $117k–150k | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/mission-systems-engineer-early-career-fe170850?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **GHD** | Graduate Electrical Engineer | 🇺🇸 FL | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-electrical-engineer-ghd-53df3b5e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
-| **1580 Micron Memory<br>Taiwan Co.** | New College Grad - ENGINEER, TD IE OPS | 🇺🇸 United States | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-college-grad-engineer-td-ie-ops-790ba7ce?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Pape-Dawson** | Civil Graduate | 🇺🇸 Orlando, FL | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/civil-graduate-pape-dawson-9c051b65?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **IMEG** | Civil Engineering New Graduate \| Charlotte, NC | 🇺🇸 Charlotte, NC | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/civil-engineering-new-graduate-charlotte-nc-imeg-98bcd4c8?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **IMEG** | Structural Engineering New Graduate \| Rock Island, IL | 🇺🇸 Rock Island, IL | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/structural-engineering-new-graduate-rock-island-il-imeg-3361eeaf?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
@@ -313,7 +312,6 @@
 | **General Matter** | Mechanical Process Engineer (New Grad) | 🇺🇸 Los Angeles, CA | $96k–106k | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/mechanical-process-engineer-new-grad-203b855e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **WSP** | Early Career Environmental Engineer | 🇺🇸 United States | $73k–100k | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-career-environmental-engineer-426b9ff5?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Westwood<br>Professional<br>Services Inc** | Land Surveyor in Training (LSIT) - Graduate Surveyor | 🇺🇸 United States | — | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/land-surveyor-in-training-lsit-graduate-surveyor-ec6543bf?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
-| **Fortinet** | Early Careers: Software Developer Engineer | 🇺🇸 United States | $92k–140k | Hybrid | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-software-developer-engineer-08dcd92e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Westinghouse<br>Electric Company** | Fuel Rod Engineer (early career) | 🇺🇸 United States | $73k–80k | Hybrid | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fuel-rod-engineer-early-career-a0c1b176?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).

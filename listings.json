@@ -1,12 +1,12 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-25T13:51:32.358Z",
-		"hash": "72b15304002c03ed73f8697bea9f8d34b56940ea46f212e731279e50eb64ac20",
-		"open_total": 1397,
+		"generated_at": "2026-12-25T22:58:03.435Z",
+		"hash": "886bb53d9852a88bbbaba892e1cf2e9c2ec66276448020bd2392efec4e56795e",
+		"open_total": 1390,
 		"regions": {
 			"us": {
-				"feed_count": 1397,
+				"feed_count": 1390,
 				"listed": 1000,
 				"closed": 52
 			}
@@ -9836,7 +9836,7 @@
 					"work_mode": "On-site",
 					"salary": "$63,000 – $80,500",
 					"posted": "2026-11-20",
-					"category": "other"
+					"category": "healthcare"
 				},
 				{
 					"slug": "graduate-program-entry-level-analytics-developer-2027-05ecd41b",
@@ -9957,7 +9957,7 @@
 					"work_mode": "On-site",
 					"salary": "$50,000",
 					"posted": "2026-11-20",
-					"category": "other"
+					"category": "marketing"
 				},
 				{
 					"slug": "sales-development-representative-summer-2027-graduates-latam-d67802c0",
@@ -9968,7 +9968,7 @@
 					"work_mode": "On-site",
 					"salary": "$50,000",
 					"posted": "2026-11-20",
-					"category": "other"
+					"category": "marketing"
 				},
 				{
 					"slug": "nurse-rn-medical-telemetry-unit-the-jewish-hospital-r283128-697b8362",
@@ -10012,7 +10012,7 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-20",
-					"category": "engineering"
+					"category": "operations"
 				},
 				{
 					"slug": "registered-nurse-rn-intermediate-care-unit-stepdown-new-c6d30224",
@@ -10782,7 +10782,7 @@
 					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-18",
-					"category": "other"
+					"category": "marketing"
 				},
 				{
 					"slug": "new-graduate-rn-surgical-trauma-mixed-acuity-fff31c8c",
@@ -10991,7 +10991,7 @@
 					"work_mode": "Hybrid",
 					"salary": "$92,300 – $140,000",
 					"posted": "2026-11-17",
-					"category": "engineering"
+					"category": "software-engineering"
 				},
 				{
 					"slug": "new-grad-lpn-05b17c73",

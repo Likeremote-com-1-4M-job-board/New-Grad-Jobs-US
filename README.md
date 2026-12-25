@@ -12,17 +12,17 @@
 
 ## Browse 1,000 new graduate jobs by category
 
-- 💻 [**Software, Data & AI**](README-Software-Data-AI.md) (87)
-- 🩺 [**Nursing & Health**](README-Nursing-Health.md) (395)
-- 🔧 [**Engineering**](README-Engineering.md) (302)
+- 💻 [**Software, Data & AI**](README-Software-Data-AI.md) (88)
+- 🩺 [**Nursing & Health**](README-Nursing-Health.md) (396)
+- 🔧 [**Engineering**](README-Engineering.md) (300)
 - 💰 [**Finance & Accounting**](README-Finance-Accounting.md) (13)
-- ⚙️ [**Business & Operations**](README-Business-Operations.md) (60)
-- 📣 [**Marketing, Sales & Design**](README-Marketing-Sales-Design.md) (38)
-- 🗂 [**Other**](README-Other.md) (105)
+- ⚙️ [**Business & Operations**](README-Business-Operations.md) (61)
+- 📣 [**Marketing, Sales & Design**](README-Marketing-Sales-Design.md) (41)
+- 🗂 [**Other**](README-Other.md) (101)
 
 ## New graduate jobs in the US
 
-[![open new graduate jobs](https://img.shields.io/badge/new_grad_jobs-1%2C397-1d5a91)](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) [![updated](https://img.shields.io/github/last-commit/Likeremote-com-1-4M-job-board/New-Grad-Jobs-US?label=updated&color=1f7a3a)](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) [![stars](https://img.shields.io/github/stars/Likeremote-com-1-4M-job-board/New-Grad-Jobs-US?label=stars&color=2b3b48)](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us)
+[![open new graduate jobs](https://img.shields.io/badge/new_grad_jobs-1%2C390-1d5a91)](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) [![updated](https://img.shields.io/github/last-commit/Likeremote-com-1-4M-job-board/New-Grad-Jobs-US?label=updated&color=1f7a3a)](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) [![stars](https://img.shields.io/github/stars/Likeremote-com-1-4M-job-board/New-Grad-Jobs-US?label=stars&color=2b3b48)](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us)
 
 New graduate jobs anywhere in the US: nursing residencies, software, data, civil, mechanical and electrical engineering, finance, marketing, operations and more, on-site, hybrid and remote. We find them on company career pages, list the newest first, and this list updates by itself every 6 hours.
 

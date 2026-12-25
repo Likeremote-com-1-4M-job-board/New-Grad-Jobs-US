@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ **Business & Operations** · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-60 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+61 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -63,6 +63,7 @@
 | **Hamilton Lane<br>Advisors, LLC** | Paralegal, Early-Career Track | 🇺🇸 Conshohocken, PA | — | On-site | Nov 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/paralegal-early-career-track-3f3dcdbd?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **HP** | Supply Chain Rotational Graduate Program (Non-Technical) | 🇺🇸 Spring, TX | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-rotational-graduate-program-non-technical-b7bafbbe?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **0063 Applied<br>Materials India<br>Private Limited** | Global Supply Chain Rotational Program, Buyer I, New College Grad- Bachelor's (Santa Clara, CA) | 🇺🇸 Santa Clara, CA | — | On-site | Nov 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/uyer-i-new-college-grad-bachelor-s-santa-clara-ca-r2627043-1-9a9619b2?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **1580 Micron Memory<br>Taiwan Co.** | New College Grad - ENGINEER, TD IE OPS | 🇺🇸 United States | — | On-site | Nov 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-college-grad-engineer-td-ie-ops-790ba7ce?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Infineon** | Graduate - Supply Chain Procurement Specialist | 🇺🇸 Leominster, MA | $55k–70k | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-procurement-senior-specialist-4b2b88d7?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **IXL Learning** | Associate Customer Support Analyst, New Grad | 🇺🇸 San Mateo, CA | $25–26 | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/associate-customer-support-analyst-new-grad-aab2f7de?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Rutland Water<br>Cycling Limited** | Early Career Talent Associate | 🇺🇸 United States | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-career-talent-associate-133397c7?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |

@@ -4,7 +4,7 @@
 
 💻 **Software, Data & AI** · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-87 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+88 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -99,5 +99,6 @@
 | **ByteDance** | Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD) | 🇺🇸 San Jose, CA | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/research-scientist-graduate-ai-native-database-systems-2027-bytedance-594a3c3e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **GF USLLC** | AI/ML Device Modeling Engineer (2027 New College Graduate) | 🇺🇸 United States | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-enabled-device-modeling-539f9660?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Rutland Water<br>Cycling Limited** | Early Career Data Engineer | 🇺🇸 United States | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-career-data-engineer-310c468f?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Fortinet** | Early Careers: Software Developer Engineer | 🇺🇸 United States | $92k–140k | Hybrid | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-software-developer-engineer-08dcd92e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).
