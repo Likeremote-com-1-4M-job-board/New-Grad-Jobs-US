@@ -1,20 +1,64 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-25T22:58:03.435Z",
-		"hash": "886bb53d9852a88bbbaba892e1cf2e9c2ec66276448020bd2392efec4e56795e",
-		"open_total": 1390,
+		"generated_at": "2026-12-26T05:56:23.336Z",
+		"hash": "893b7cc3407440a854e0abf388d19cb4cfeec90eea8bd0fa07472fea4f80135a",
+		"open_total": 1377,
 		"regions": {
 			"us": {
-				"feed_count": 1390,
+				"feed_count": 1377,
 				"listed": 1000,
-				"closed": 52
+				"closed": 58
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "rn-registered-nurse-new-grads-trinity-health-2ba1550d",
+					"company": "Trinity Health",
+					"title": "RN - Registered Nurse - New Grads",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-7a-neurovascular-telemetry-allegheny-general-hm-life-insurance-company-6bbfedec",
+					"company": "HM Life Insurance Company",
+					"title": "Graduate Nurse 7A Neurovascular Telemetry, Allegheny General",
+					"city": "Pittsburgh, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-emergency-allegheny-general-hm-life-insurance-company-aaf6e877",
+					"company": "HM Life Insurance Company",
+					"title": "Graduate Nurse Emergency, Allegheny General",
+					"city": "Pittsburgh, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "healthcare"
+				},
+				{
+					"slug": "product-demo-portuguese-speaker-recent-college-grads-gartner-9fe377a6",
+					"company": "Gartner",
+					"title": "Product Demo (Portuguese Speaker) - Recent College Grads",
+					"city": "Fort Myers, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "other"
+				},
 				{
 					"slug": "new-grad-registered-nurse-bariatrics-ascension-b28d509f",
 					"company": "Ascension",
@@ -157,6 +201,17 @@
 					"salary": null,
 					"posted": "2026-12-24",
 					"category": "operations"
+				},
+				{
+					"slug": "engineer-i-flight-test-new-grad-6219-shield-ai-744852d0",
+					"company": "Shield AI",
+					"title": "Engineer I, Flight Test - New Grad - 6219",
+					"city": "San Diego, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$77,000 – $115,000",
+					"posted": "2026-12-24",
+					"category": "engineering"
 				},
 				{
 					"slug": "ai-fde-forward-deployed-engineer-master-s-phd-new-grad-2027-databricks-4173f175",
@@ -671,17 +726,6 @@
 					"city": "Richmond, VA",
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "healthcare"
-				},
-				{
-					"slug": "registered-nurse-new-graduate-endoscopy-c72eaeec",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "Registered Nurse New Graduate Endoscopy",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "healthcare"
@@ -1248,17 +1292,6 @@
 					"category": "healthcare"
 				},
 				{
-					"slug": "software-engineer-new-grad-onsite-rtx-b924ea5b",
-					"company": "RTX",
-					"title": "Software Engineer New Grad (Onsite)",
-					"city": "MD",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "graduate-nurse-registered-nurse-rn-ssm-health-businesses-a8430765",
 					"company": "SSM Health Businesses",
 					"title": "Graduate Nurse - Registered Nurse (RN)",
@@ -1273,17 +1306,6 @@
 					"slug": "new-graduate-rn-surgical-sisters-of-charity-of-d16dd96f",
 					"company": "Sisters of Charity of Leavenworth Health System Inc",
 					"title": "New Graduate RN Surgical",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "healthcare"
-				},
-				{
-					"slug": "registered-nurse-new-graduate-labor-and-delivery-sisters-of-charity-of-842f189f",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "Registered Nurse New Graduate Labor and Delivery",
 					"city": null,
 					"country_code": "US",
 					"work_mode": "Hybrid",
@@ -1378,17 +1400,6 @@
 					"salary": "$60,000",
 					"posted": "2026-12-21",
 					"category": "other"
-				},
-				{
-					"slug": "software-engineer-new-college-graduate-teradyne-agoura-hills-d87c7728",
-					"company": "Teradyne",
-					"title": "Software Engineer, New College Graduate, (Teradyne, Agoura Hills, CA)",
-					"city": "Agoura Hills, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$79,500 – $127,100",
-					"posted": "2026-12-21",
-					"category": "software-engineering"
 				},
 				{
 					"slug": "system-software-engineer-new-college-grad-2027-nvidia-fd573a11",
@@ -1996,17 +2007,6 @@
 					"category": "healthcare"
 				},
 				{
-					"slug": "new-grad-registered-nurse-icu-sisters-of-charity-of-2146dc68",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "New Grad Registered Nurse ICU",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "healthcare"
-				},
-				{
 					"slug": "new-college-grad-equipment-engineer-1580-micron-memory-taiwan-co-89a5e9ac",
 					"company": "1580 Micron Memory Taiwan Co.",
 					"title": "New College Grad - Equipment Engineer",
@@ -2159,6 +2159,17 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "engineering"
+				},
+				{
+					"slug": "early-career-software-engineer-hybrid-position-jack-henry-c9e7193c",
+					"company": "Jack Henry",
+					"title": "Early Career Software Engineer (Hybrid position)",
+					"city": "Monett, MO",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "software-engineering"
 				},
 				{
 					"slug": "early-career-civil-engineer-wsp-84d93523",
@@ -3239,17 +3250,6 @@
 					"category": "healthcare"
 				},
 				{
-					"slug": "new-grad-rn-acuity-adaptable-sisters-of-charity-of-a4150d12",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "New Grad RN Acuity Adaptable",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "healthcare"
-				},
-				{
 					"slug": "new-college-grad-construction-permitting-specialist-1580-micron-memory-taiwan-co-c36a7e48",
 					"company": "1580 Micron Memory Taiwan Co.",
 					"title": "New College Grad - Construction Permitting Specialist",
@@ -3402,6 +3402,17 @@
 					"salary": null,
 					"posted": "2026-12-15",
 					"category": "operations"
+				},
+				{
+					"slug": "new-grad-rn-acuity-adaptable-sisters-of-charity-of-a4150d12",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "New Grad RN Acuity Adaptable",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "healthcare"
 				},
 				{
 					"slug": "graduate-program-of-stellantis-supplier-quality-6fb4e652",
@@ -4801,17 +4812,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "graduate-acoustician-tlc-engineering-solutions-inc-e684ac2c",
-					"company": "TLC Engineering Solutions, Inc.",
-					"title": "Graduate Acoustician",
-					"city": "Stamford, CT",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$35.81 – $39.42 / hour",
-					"posted": "2026-12-10",
-					"category": "other"
-				},
-				{
 					"slug": "early-career-spaceflight-hardware-propulsion-engineer-mclaurin-aerospace-ee70276f",
 					"company": "Mclaurin Aerospace",
 					"title": "Early Career Spaceflight Hardware Propulsion Engineer",
@@ -5041,6 +5041,17 @@
 					"salary": null,
 					"posted": "2026-12-10",
 					"category": "engineering"
+				},
+				{
+					"slug": "graduate-acoustician-tlc-engineering-solutions-inc-e684ac2c",
+					"company": "TLC Engineering Solutions, Inc.",
+					"title": "Graduate Acoustician",
+					"city": "Stamford, CT",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$35.81 – $39.42 / hour",
+					"posted": "2026-12-10",
+					"category": "other"
 				},
 				{
 					"slug": "community-based-therapist-master-s-graduate-lifestance-health-217d0b9c",
@@ -6451,28 +6462,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-nurse-neuro-icu-allegheny-general-98827813",
-					"company": "HM Life Insurance Company",
-					"title": "Graduate Nurse Neuro ICU, Allegheny General",
-					"city": "Pittsburgh, PA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "graduate-nurse-registered-nurse-rn-ca27dad2",
-					"company": "SSM Health Businesses",
-					"title": "Graduate Nurse- Registered Nurse (RN)",
-					"city": "OK",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
 					"slug": "new-grad-rn-resident-cardiovascular-high-acuity-stepdown-fda54c9c",
 					"company": "Cleveland Clinic",
 					"title": "New Grad RN Resident - Cardiovascular High Acuity Stepdown Unit",
@@ -6501,6 +6490,17 @@
 					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "perioperative-services-registered-nurse-new-grad-146f9a14",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "Perioperative Services Registered Nurse NEW GRAD",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-04",
 					"category": "healthcare"
@@ -6741,6 +6741,28 @@
 					"company": "Fresenius Medical Care",
 					"title": "New Graduate Nurse",
 					"city": "Greensboro, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-neuro-icu-allegheny-general-98827813",
+					"company": "HM Life Insurance Company",
+					"title": "Graduate Nurse Neuro ICU, Allegheny General",
+					"city": "Pittsburgh, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-registered-nurse-rn-ca27dad2",
+					"company": "SSM Health Businesses",
+					"title": "Graduate Nurse- Registered Nurse (RN)",
+					"city": "OK",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -8244,28 +8266,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-engineer-civil-site-development-black-veatch-62f32a2c",
-					"company": "Black & Veatch",
-					"title": "Graduate Engineer, Civil - Site Development",
-					"city": "Ann Arbor, MI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$18.72 – $36.95",
-					"posted": "2026-11-30",
-					"category": "engineering"
-				},
-				{
-					"slug": "international-graduate-quality-schott-47c25c3a",
-					"company": "SCHOTT",
-					"title": "International Graduate - Quality",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
 					"slug": "graduate-fire-protection-engineer-2026-mott-macdonald-4ffd6779",
 					"company": "Mott MacDonald",
 					"title": "Graduate Fire Protection Engineer - 2026",
@@ -8286,6 +8286,28 @@
 					"salary": "$77,900.00 – $95,910.15",
 					"posted": "2026-11-30",
 					"category": "engineering"
+				},
+				{
+					"slug": "graduate-engineer-civil-site-development-black-veatch-62f32a2c",
+					"company": "Black & Veatch",
+					"title": "Graduate Engineer, Civil - Site Development",
+					"city": "Ann Arbor, MI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$18.72 – $36.95",
+					"posted": "2026-11-30",
+					"category": "engineering"
+				},
+				{
+					"slug": "international-graduate-quality-schott-47c25c3a",
+					"company": "SCHOTT",
+					"title": "International Graduate - Quality",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "other"
 				},
 				{
 					"slug": "part-time-remote-bcba-hackensack-nj-new-grads-welcome-40-60-oos-management-corp-8f3b6e78",
@@ -9784,17 +9806,6 @@
 					"category": "healthcare"
 				},
 				{
-					"slug": "engineer-evolve-an-apple-services-rotation-program-ef77baf6",
-					"company": "Apple",
-					"title": "Engineer, Evolve - an Apple Services Rotation Program | Engineering New Grads",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$129,300 – $225,300",
-					"posted": "2026-11-20",
-					"category": "engineering"
-				},
-				{
 					"slug": "early-career-ai-platform-autonomy-c5e35564",
 					"company": "Rivian",
 					"title": "Early Career - AI Platform, Autonomy",
@@ -11003,20 +11014,81 @@
 					"salary": null,
 					"posted": "2026-11-17",
 					"category": "healthcare"
-				},
-				{
-					"slug": "fuel-rod-engineer-early-career-a0c1b176",
-					"company": "Westinghouse Electric Company",
-					"title": "Fuel Rod Engineer (early career)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$73,000 – $80,000",
-					"posted": "2026-11-17",
-					"category": "engineering"
 				}
 			],
 			"closed": [
+				{
+					"slug": "registered-nurse-new-graduate-endoscopy-c72eaeec",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "Registered Nurse New Graduate Endoscopy",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "healthcare",
+					"closed_at": "2026-12-26"
+				},
+				{
+					"slug": "software-engineer-new-grad-onsite-rtx-b924ea5b",
+					"company": "RTX",
+					"title": "Software Engineer New Grad (Onsite)",
+					"city": "MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "software-engineering",
+					"closed_at": "2026-12-26"
+				},
+				{
+					"slug": "registered-nurse-new-graduate-labor-and-delivery-sisters-of-charity-of-842f189f",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "Registered Nurse New Graduate Labor and Delivery",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "healthcare",
+					"closed_at": "2026-12-26"
+				},
+				{
+					"slug": "software-engineer-new-college-graduate-teradyne-agoura-hills-d87c7728",
+					"company": "Teradyne",
+					"title": "Software Engineer, New College Graduate, (Teradyne, Agoura Hills, CA)",
+					"city": "Agoura Hills, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$79,500 – $127,100",
+					"posted": "2026-12-21",
+					"category": "software-engineering",
+					"closed_at": "2026-12-26"
+				},
+				{
+					"slug": "new-grad-registered-nurse-icu-sisters-of-charity-of-2146dc68",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "New Grad Registered Nurse ICU",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "healthcare",
+					"closed_at": "2026-12-26"
+				},
+				{
+					"slug": "engineer-evolve-an-apple-services-rotation-program-ef77baf6",
+					"company": "Apple",
+					"title": "Engineer, Evolve - an Apple Services Rotation Program | Engineering New Grads",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$129,300 – $225,300",
+					"posted": "2026-11-20",
+					"category": "engineering",
+					"closed_at": "2026-12-26"
+				},
 				{
 					"slug": "lpn-nurse-residency-program-bayada-home-health-care-763dcf32",
 					"company": "BAYADA Home Health Care",

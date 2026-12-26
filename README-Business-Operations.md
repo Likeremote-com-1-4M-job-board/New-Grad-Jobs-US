@@ -10,7 +10,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Cerity Partners** | 🆕 Client Service Associate \| New College Graduate 2027 | 🇺🇸 Norfolk, VA | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/client-service-associate-new-college-graduate-2027-cerity-partners-33180d56?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Cerity Partners** | Client Service Associate \| New College Graduate 2027 | 🇺🇸 Norfolk, VA | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/client-service-associate-new-college-graduate-2027-cerity-partners-33180d56?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Regal Beloit<br>(Changzhou) Co.,<br>Ltd** | Operations Management Early Career Rotational Program Associate | 🇺🇸 Downers Grove, IL | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/gement-early-career-rotational-program-associate-r26-04607-1-01a07e9e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Croda** | Graduate Development Program-Operations and Engineering | 🇺🇸 Mill Hall, PA | — | On-site | Dec 23 | 🔒 |
 | **The<br>Toronto-Dominion<br>Bank (Canada)** | Specialized HR Manager - Graduate Leadership Program | 🇺🇸 Mount Laurel, NJ | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/specialized-hr-manager-graduate-leadership-prgram-e351fd66?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
