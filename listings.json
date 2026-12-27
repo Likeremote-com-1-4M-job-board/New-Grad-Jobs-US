@@ -1,14 +1,14 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-26T21:52:20.452Z",
-		"hash": "d26b4b58e5fce3c1b3a126336e7cd72ac9c90269b4c7d2927c63e4c8c9a90c82",
-		"open_total": 1367,
+		"generated_at": "2026-12-27T05:49:47.051Z",
+		"hash": "814f7a52fb8fbbc08d5076cf13065ab5011e3c0fbc164f88734f8315474cdd28",
+		"open_total": 1356,
 		"regions": {
 			"us": {
-				"feed_count": 1367,
+				"feed_count": 1356,
 				"listed": 1000,
-				"closed": 58
+				"closed": 61
 			}
 		}
 	},
@@ -4350,17 +4350,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "ops-essie-graduate-support-services-university-of-florida-ecdbb72c",
-					"company": "University of Florida",
-					"title": "OPS-ESSIE Graduate Support Services",
-					"city": "Gainesville, FL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$15",
-					"posted": "2026-12-11",
-					"category": "operations"
-				},
-				{
 					"slug": "rotational-engineering-program-cap-may-2027-grads-subaru-of-indiana-automotive-0f812206",
 					"company": "Subaru of Indiana Automotive",
 					"title": "Rotational Engineering Program (CAP) - May 2027 Grads",
@@ -4812,6 +4801,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "graduate-acoustician-tlc-engineering-solutions-inc-e684ac2c",
+					"company": "TLC Engineering Solutions, Inc.",
+					"title": "Graduate Acoustician",
+					"city": "Stamford, CT",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$35.81 – $39.42 / hour",
+					"posted": "2026-12-10",
+					"category": "other"
+				},
+				{
 					"slug": "early-career-spaceflight-hardware-propulsion-engineer-mclaurin-aerospace-ee70276f",
 					"company": "Mclaurin Aerospace",
 					"title": "Early Career Spaceflight Hardware Propulsion Engineer",
@@ -5041,17 +5041,6 @@
 					"salary": null,
 					"posted": "2026-12-10",
 					"category": "engineering"
-				},
-				{
-					"slug": "graduate-acoustician-tlc-engineering-solutions-inc-e684ac2c",
-					"company": "TLC Engineering Solutions, Inc.",
-					"title": "Graduate Acoustician",
-					"city": "Stamford, CT",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$35.81 – $39.42 / hour",
-					"posted": "2026-12-10",
-					"category": "other"
 				},
 				{
 					"slug": "community-based-therapist-master-s-graduate-lifestance-health-217d0b9c",
@@ -6000,17 +5989,6 @@
 					"category": "operations"
 				},
 				{
-					"slug": "business-and-process-analyst-new-or-recent-graduate-bmo-bank-n-a-178ae3bb",
-					"company": "BMO Bank N.A.",
-					"title": "Business and Process Analyst (New or Recent Graduate Opportunity) Immediate Start Date",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-07",
-					"category": "other"
-				},
-				{
 					"slug": "rn-residency-and-transition-program-coordinator-nevada-state-high-school-5f3ac037",
 					"company": "Nevada State High School",
 					"title": "RN Residency and Transition Program Coordinator",
@@ -6462,6 +6440,28 @@
 					"category": "engineering"
 				},
 				{
+					"slug": "graduate-nurse-neuro-icu-allegheny-general-98827813",
+					"company": "HM Life Insurance Company",
+					"title": "Graduate Nurse Neuro ICU, Allegheny General",
+					"city": "Pittsburgh, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-registered-nurse-rn-ca27dad2",
+					"company": "SSM Health Businesses",
+					"title": "Graduate Nurse- Registered Nurse (RN)",
+					"city": "OK",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
 					"slug": "new-grad-rn-resident-cardiovascular-high-acuity-stepdown-fda54c9c",
 					"company": "Cleveland Clinic",
 					"title": "New Grad RN Resident - Cardiovascular High Acuity Stepdown Unit",
@@ -6741,28 +6741,6 @@
 					"company": "Fresenius Medical Care",
 					"title": "New Graduate Nurse",
 					"city": "Greensboro, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "graduate-nurse-neuro-icu-allegheny-general-98827813",
-					"company": "HM Life Insurance Company",
-					"title": "Graduate Nurse Neuro ICU, Allegheny General",
-					"city": "Pittsburgh, PA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "graduate-nurse-registered-nurse-rn-ca27dad2",
-					"company": "SSM Health Businesses",
-					"title": "Graduate Nurse- Registered Nurse (RN)",
-					"city": "OK",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -8266,28 +8244,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-fire-protection-engineer-2026-mott-macdonald-4ffd6779",
-					"company": "Mott MacDonald",
-					"title": "Graduate Fire Protection Engineer - 2026",
-					"city": "San Diego, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$77,000 – $86,000",
-					"posted": "2026-11-30",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-engineer-civil-water-northeast-region-black-veatch-23b883e0",
-					"company": "Black & Veatch",
-					"title": "Graduate Engineer, Civil - Water (Northeast Region)",
-					"city": "Charlotte, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$77,900.00 – $95,910.15",
-					"posted": "2026-11-30",
-					"category": "engineering"
-				},
-				{
 					"slug": "graduate-engineer-civil-site-development-black-veatch-62f32a2c",
 					"company": "Black & Veatch",
 					"title": "Graduate Engineer, Civil - Site Development",
@@ -8308,6 +8264,28 @@
 					"salary": null,
 					"posted": "2026-11-30",
 					"category": "other"
+				},
+				{
+					"slug": "graduate-fire-protection-engineer-2026-mott-macdonald-4ffd6779",
+					"company": "Mott MacDonald",
+					"title": "Graduate Fire Protection Engineer - 2026",
+					"city": "San Diego, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$77,000 – $86,000",
+					"posted": "2026-11-30",
+					"category": "engineering"
+				},
+				{
+					"slug": "graduate-engineer-civil-water-northeast-region-black-veatch-23b883e0",
+					"company": "Black & Veatch",
+					"title": "Graduate Engineer, Civil - Water (Northeast Region)",
+					"city": "Charlotte, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$77,900.00 – $95,910.15",
+					"posted": "2026-11-30",
+					"category": "engineering"
 				},
 				{
 					"slug": "part-time-remote-bcba-hackensack-nj-new-grads-welcome-40-60-oos-management-corp-8f3b6e78",
@@ -9031,17 +9009,6 @@
 					"city": "Winnemucca, NV",
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-25",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-engineer-traffic-engineering-city-of-arlington-1d8764cb",
-					"company": "City of Arlington",
-					"title": "Graduate Engineer - Traffic Engineering",
-					"city": null,
-					"country_code": "US",
-					"work_mode": null,
 					"salary": null,
 					"posted": "2026-11-25",
 					"category": "engineering"
@@ -11014,9 +10981,78 @@
 					"salary": null,
 					"posted": "2026-11-17",
 					"category": "healthcare"
+				},
+				{
+					"slug": "fuel-rod-engineer-early-career-a0c1b176",
+					"company": "Westinghouse Electric Company",
+					"title": "Fuel Rod Engineer (early career)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$73,000 – $80,000",
+					"posted": "2026-11-17",
+					"category": "engineering"
+				},
+				{
+					"slug": "early-careers-property-risk-specialist-98786a25",
+					"company": "Aon",
+					"title": "Early Careers: Property Risk Specialist",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$63,000 – $80,500",
+					"posted": "2026-11-17",
+					"category": "finance"
+				},
+				{
+					"slug": "commercial-operations-associate-early-career-ead504cc",
+					"company": "Bask Health",
+					"title": "Commercial Operations Associate, Early Career",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-11-17",
+					"category": "operations"
 				}
 			],
 			"closed": [
+				{
+					"slug": "ops-essie-graduate-support-services-university-of-florida-ecdbb72c",
+					"company": "University of Florida",
+					"title": "OPS-ESSIE Graduate Support Services",
+					"city": "Gainesville, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$15",
+					"posted": "2026-12-11",
+					"category": "operations",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "business-and-process-analyst-new-or-recent-graduate-bmo-bank-n-a-178ae3bb",
+					"company": "BMO Bank N.A.",
+					"title": "Business and Process Analyst (New or Recent Graduate Opportunity) Immediate Start Date",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "graduate-engineer-traffic-engineering-city-of-arlington-1d8764cb",
+					"company": "City of Arlington",
+					"title": "Graduate Engineer - Traffic Engineering",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "engineering",
+					"closed_at": "2026-12-27"
+				},
 				{
 					"slug": "registered-nurse-new-graduate-endoscopy-c72eaeec",
 					"company": "Sisters of Charity of Leavenworth Health System Inc",

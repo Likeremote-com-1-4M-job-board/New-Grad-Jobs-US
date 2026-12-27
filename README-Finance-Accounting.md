@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 **Finance & Accounting** · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-13 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+14 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -25,5 +25,6 @@
 | **Barclays** | Banking Analyst (Coverage M&amp;A) Graduate Program 2027 New York City | 🇺🇸 New York City, NY | — | On-site | Nov 23 | 🔒 |
 | **Affirm** | Internal Auditor I (2027 Early Career Program) | 🇺🇸 New York City, NY | $94k | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internal-auditor-i-2027-early-career-program-a25b1bbd?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Affirm** | Capital Markets Specialist I (2027 Early Career Program) | 🇺🇸 New York City, NY | $138k | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/capital-markets-specialist-i-2027-early-career-program-76620ddf?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Aon** | Early Careers: Property Risk Specialist | 🇺🇸 United States | $63k–81k | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-property-risk-specialist-98786a25?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).
