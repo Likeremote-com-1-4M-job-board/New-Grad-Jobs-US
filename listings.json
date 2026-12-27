@@ -1,12 +1,12 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-27T05:49:47.051Z",
-		"hash": "814f7a52fb8fbbc08d5076cf13065ab5011e3c0fbc164f88734f8315474cdd28",
-		"open_total": 1356,
+		"generated_at": "2026-12-27T22:18:59.492Z",
+		"hash": "6a6878b8d7fa2f99184d5204adfc471c718dcf9e79ae8ca341826434daeb96bb",
+		"open_total": 1351,
 		"regions": {
 			"us": {
-				"feed_count": 1356,
+				"feed_count": 1351,
 				"listed": 1000,
 				"closed": 61
 			}
