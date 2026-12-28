@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 **Other**
 
-101 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+103 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -115,5 +115,7 @@
 | **IMEG** | Technology Design New Graduate \| Austin, TX | 🇺🇸 Austin, TX | — | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/technology-design-new-graduate-austin-tx-imeg-05fe6a59?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Johns Hopkins<br>Applied Physics<br>Laboratory** | 2027 Graduate - Acoustic and Electromagnetic Sensors and Systems | 🇺🇸 United States | $85k–165k | On-site | Nov 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-graduate-acoustic-and-electromagnetic-sensors-and-6c26ebca?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Johns Hopkins<br>Applied Physics<br>Laboratory** | 2027 Graduate - Missile Effectiveness Modeling and Simulation Analyst | 🇺🇸 United States | $85k–165k | On-site | Nov 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-graduate-missile-effectiveness-modeling-and-simulation-dc821933?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Cornell University** | Graduate Field Assistant / Course Coordinator | 🇺🇸 United States | — | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/s-graduate-field-assistant-course-coordinator-wdr-00061548-1-cfcefc7d?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Eight Sleep** | New Grad - Business Functions | 🇺🇸 United States | — | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-grad-business-functions-1aebae16?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).

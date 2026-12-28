@@ -1,20 +1,31 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-27T22:18:59.492Z",
-		"hash": "6a6878b8d7fa2f99184d5204adfc471c718dcf9e79ae8ca341826434daeb96bb",
-		"open_total": 1351,
+		"generated_at": "2026-12-28T06:41:27.711Z",
+		"hash": "f3d726235116d757dc5939bfac3ad3d5824086b1e453cb85c0dac31e49b97f43",
+		"open_total": 1339,
 		"regions": {
 			"us": {
-				"feed_count": 1351,
+				"feed_count": 1339,
 				"listed": 1000,
-				"closed": 61
+				"closed": 65
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "nurse-graduate-main-operating-room-full-time-university-of-mississippi-2a1235e8",
+					"company": "University of Mississippi Medical Center",
+					"title": "Nurse Graduate - Main Operating Room - Full Time",
+					"city": "Jackson, MS",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "healthcare"
+				},
 				{
 					"slug": "rn-registered-nurse-new-grads-trinity-health-2ba1550d",
 					"company": "Trinity Health",
@@ -302,17 +313,6 @@
 					"category": "operations"
 				},
 				{
-					"slug": "n-campus-new-grad-rn-resident-pediatric-stepdown-unit-350808-e7ab0b5b",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN Resident – Pediatric Stepdown Unit",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "healthcare"
-				},
-				{
 					"slug": "s-new-grad-rn-resident-pulmonary-integrated-care-unit-333323-a5acf938",
 					"company": "Cleveland Clinic",
 					"title": "New Grad RN Resident – Progressive Pulmonary Care Unit",
@@ -465,17 +465,6 @@
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "engineering"
-				},
-				{
-					"slug": "new-grad-rn-resident-pediatric-cardiac-stepdown-cleveland-clinic-1927dfcf",
-					"company": "Cleveland Clinic",
-					"title": "New Grad RN Resident - Pediatric Cardiac Stepdown",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "healthcare"
 				},
 				{
 					"slug": "new-grad-rn-resident-neuro-cleveland-clinic-e8e3a19c",
@@ -1563,17 +1552,6 @@
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": "$60,000 – $65,000 / year",
-					"posted": "2026-12-18",
-					"category": "operations"
-				},
-				{
-					"slug": "customer-solutions-manager-innovate-8d40addb",
-					"company": "Ericsson",
-					"title": "Customer Solutions Analyst- Early Career",
-					"city": "Morristown, NJ",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$96,000 – $126,000",
 					"posted": "2026-12-18",
 					"category": "operations"
 				},
@@ -3250,6 +3228,28 @@
 					"category": "healthcare"
 				},
 				{
+					"slug": "process-operations-transformation-graduate-hpe-342a4ba5",
+					"company": "HPE",
+					"title": "Process & Operations Transformation Graduate",
+					"city": "Spring, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "operations"
+				},
+				{
+					"slug": "new-grad-rn-acuity-adaptable-sisters-of-charity-of-a4150d12",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "New Grad RN Acuity Adaptable",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-15",
+					"category": "healthcare"
+				},
+				{
 					"slug": "new-college-grad-construction-permitting-specialist-1580-micron-memory-taiwan-co-c36a7e48",
 					"company": "1580 Micron Memory Taiwan Co.",
 					"title": "New College Grad - Construction Permitting Specialist",
@@ -3388,28 +3388,6 @@
 					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "healthcare"
-				},
-				{
-					"slug": "process-operations-transformation-graduate-hpe-342a4ba5",
-					"company": "HPE",
-					"title": "Process & Operations Transformation Graduate",
-					"city": "Spring, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-15",
-					"category": "operations"
-				},
-				{
-					"slug": "new-grad-rn-acuity-adaptable-sisters-of-charity-of-a4150d12",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "New Grad RN Acuity Adaptable",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-15",
 					"category": "healthcare"
@@ -4196,17 +4174,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "integration-engineer-early-career-3927c17a",
-					"company": "Ericsson",
-					"title": "Integration Engineer (Early Career)",
-					"city": "Plano, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$1",
-					"posted": "2026-12-11",
-					"category": "engineering"
-				},
-				{
 					"slug": "social-media-specialist-community-early-career-sf-affirm-ecbf9d9d",
 					"company": "Affirm",
 					"title": "Social Media Specialist - Community, Early Career (SF)",
@@ -4801,6 +4768,39 @@
 					"category": "other"
 				},
 				{
+					"slug": "energy-and-commodities-trainee-broker-graduate-program-2026-7363a23f",
+					"company": "TP ICAP Americas Holdings Inc.",
+					"title": "Energy and Commodities Trainee Broker Graduate Program 2027",
+					"city": "Houston, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "engineering"
+				},
+				{
+					"slug": "software-fsw-requirements-engineer-early-career-es3-amentum-dd51592c",
+					"company": "Amentum",
+					"title": "Software (FSW) Requirements Engineer (Early Career) ES3",
+					"city": "Huntsville, AL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "graduate-technology-engineer-tlc-engineering-solutions-inc-956289c6",
+					"company": "TLC Engineering Solutions, Inc.",
+					"title": "Graduate Technology Engineer",
+					"city": "Miami, FL",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "engineering"
+				},
+				{
 					"slug": "graduate-acoustician-tlc-engineering-solutions-inc-e684ac2c",
 					"company": "TLC Engineering Solutions, Inc.",
 					"title": "Graduate Acoustician",
@@ -5008,39 +5008,6 @@
 					"salary": null,
 					"posted": "2026-12-10",
 					"category": "healthcare"
-				},
-				{
-					"slug": "energy-and-commodities-trainee-broker-graduate-program-2026-7363a23f",
-					"company": "TP ICAP Americas Holdings Inc.",
-					"title": "Energy and Commodities Trainee Broker Graduate Program 2027",
-					"city": "Houston, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "engineering"
-				},
-				{
-					"slug": "software-fsw-requirements-engineer-early-career-es3-amentum-dd51592c",
-					"company": "Amentum",
-					"title": "Software (FSW) Requirements Engineer (Early Career) ES3",
-					"city": "Huntsville, AL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "graduate-technology-engineer-tlc-engineering-solutions-inc-956289c6",
-					"company": "TLC Engineering Solutions, Inc.",
-					"title": "Graduate Technology Engineer",
-					"city": "Miami, FL",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "engineering"
 				},
 				{
 					"slug": "community-based-therapist-master-s-graduate-lifestance-health-217d0b9c",
@@ -6440,6 +6407,39 @@
 					"category": "engineering"
 				},
 				{
+					"slug": "software-engineer-new-college-grad-bs-ms-degree-santa-clara-3f164b13",
+					"company": "0063 Applied Materials India Private Limited",
+					"title": "Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "new-graduate-nurse-583e319e",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate Nurse",
+					"city": "West Columbia, SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-graduate-nurse-670426d9",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate Nurse",
+					"city": "Greensboro, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "healthcare"
+				},
+				{
 					"slug": "graduate-nurse-neuro-icu-allegheny-general-98827813",
 					"company": "HM Life Insurance Company",
 					"title": "Graduate Nurse Neuro ICU, Allegheny General",
@@ -6708,39 +6708,6 @@
 					"company": "Excel Prep",
 					"title": "Student Analyst or Early Career BCBA: Clinical Outcomes and OBM",
 					"city": "Champaign, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "software-engineer-new-college-grad-bs-ms-degree-santa-clara-3f164b13",
-					"company": "0063 Applied Materials India Private Limited",
-					"title": "Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "new-graduate-nurse-583e319e",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate Nurse",
-					"city": "West Columbia, SC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "healthcare"
-				},
-				{
-					"slug": "new-graduate-nurse-670426d9",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate Nurse",
-					"city": "Greensboro, NC",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -8244,28 +8211,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-engineer-civil-site-development-black-veatch-62f32a2c",
-					"company": "Black & Veatch",
-					"title": "Graduate Engineer, Civil - Site Development",
-					"city": "Ann Arbor, MI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$18.72 – $36.95",
-					"posted": "2026-11-30",
-					"category": "engineering"
-				},
-				{
-					"slug": "international-graduate-quality-schott-47c25c3a",
-					"company": "SCHOTT",
-					"title": "International Graduate - Quality",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-30",
-					"category": "other"
-				},
-				{
 					"slug": "graduate-fire-protection-engineer-2026-mott-macdonald-4ffd6779",
 					"company": "Mott MacDonald",
 					"title": "Graduate Fire Protection Engineer - 2026",
@@ -8286,6 +8231,28 @@
 					"salary": "$77,900.00 – $95,910.15",
 					"posted": "2026-11-30",
 					"category": "engineering"
+				},
+				{
+					"slug": "graduate-engineer-civil-site-development-black-veatch-62f32a2c",
+					"company": "Black & Veatch",
+					"title": "Graduate Engineer, Civil - Site Development",
+					"city": "Ann Arbor, MI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$18.72 – $36.95",
+					"posted": "2026-11-30",
+					"category": "engineering"
+				},
+				{
+					"slug": "international-graduate-quality-schott-47c25c3a",
+					"company": "SCHOTT",
+					"title": "International Graduate - Quality",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-30",
+					"category": "other"
 				},
 				{
 					"slug": "part-time-remote-bcba-hackensack-nj-new-grads-welcome-40-60-oos-management-corp-8f3b6e78",
@@ -11014,9 +10981,90 @@
 					"salary": null,
 					"posted": "2026-11-17",
 					"category": "operations"
+				},
+				{
+					"slug": "s-graduate-field-assistant-course-coordinator-wdr-00061548-1-cfcefc7d",
+					"company": "Cornell University",
+					"title": "Graduate Field Assistant / Course Coordinator",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-17",
+					"category": "other"
+				},
+				{
+					"slug": "new-graduate-ortho-rn-4a33d223",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "New Graduate Ortho RN",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-17",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-grad-business-functions-1aebae16",
+					"company": "Eight Sleep",
+					"title": "New Grad - Business Functions",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-17",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "n-campus-new-grad-rn-resident-pediatric-stepdown-unit-350808-e7ab0b5b",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN Resident – Pediatric Stepdown Unit",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "healthcare",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "new-grad-rn-resident-pediatric-cardiac-stepdown-cleveland-clinic-1927dfcf",
+					"company": "Cleveland Clinic",
+					"title": "New Grad RN Resident - Pediatric Cardiac Stepdown",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "healthcare",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "customer-solutions-manager-innovate-8d40addb",
+					"company": "Ericsson",
+					"title": "Customer Solutions Analyst- Early Career",
+					"city": "Morristown, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$96,000 – $126,000",
+					"posted": "2026-12-18",
+					"category": "operations",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "integration-engineer-early-career-3927c17a",
+					"company": "Ericsson",
+					"title": "Integration Engineer (Early Career)",
+					"city": "Plano, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$1",
+					"posted": "2026-12-11",
+					"category": "engineering",
+					"closed_at": "2026-12-28"
+				},
 				{
 					"slug": "ops-essie-graduate-support-services-university-of-florida-ecdbb72c",
 					"company": "University of Florida",
