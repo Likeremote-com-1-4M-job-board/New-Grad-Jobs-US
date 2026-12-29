@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 **Finance & Accounting** · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-17 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+15 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -27,7 +27,5 @@
 | **Affirm** | Capital Markets Specialist I (2027 Early Career Program) | 🇺🇸 New York City, NY | $138k | On-site | Nov 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/capital-markets-specialist-i-2027-early-career-program-76620ddf?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Aon** | Early Careers: Property Risk Specialist | 🇺🇸 United States | $63k–81k | On-site | Nov 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-property-risk-specialist-98786a25?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Taptap Send** | Graduate Tax Analyst | 🇺🇸 United States | — | On-site | Nov 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-tax-analyst-48803ef9?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
-| **LPL Financial Corp** | New Grad Summer 2027 - Financial Service Professional (Fort Mill) | 🇺🇸 United States | — | On-site | Nov 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-grad-summer-2027-financial-service-professional-fort-b080fa53?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
-| **LPL Financial<br>Holdings** | New Grad Summer 2027 - Financial Service Professional (Fort Mill) | 🇺🇸 United States | — | On-site | Nov 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-grad-summer-2027-financial-service-professional-fort-6abe7f7e?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 
 Not what you are looking for? [See every category](README.md), or [browse all US jobs on likeremote.com](https://likeremote.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us).
