@@ -4,7 +4,7 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 **Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-304 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+305 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -24,6 +24,7 @@
 | **1580 Micron Memory<br>Taiwan Co.** | New College Grad - PCVD Process Engineer | 🇺🇸 Boise, ID | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-college-grad-pcvd-process-engineer-1580-micron-memory-taiwan-co-8b33f1cd?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **SEH** | Environmental Scientist - Early Career | 🇺🇸 Saint Paul, MN | — | On-site | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/environmental-scientist-early-career-seh-29907f2f?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **WSP** | Early Career Civil/Geotechnical Engineering | 🇺🇸 Elko, NV | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-career-civil-geotechnical-engineering-wsp-454f102c?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Talos** | Founding Hardware Engineer (New Grad / Early Career) | 🇺🇸 San Francisco, CA | $80k–120k | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/founding-hardware-engineer-new-grad-early-career-talos-d11be76f?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Rio Tinto** | Graduate-Electrical Engineer | 🇺🇸 Salt Lake City, UT | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/graduate-electrical-engineer-rio-tinto-f4340a56?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Gevernova** | Grid Solutions Graduate Engineer-2 | 🇺🇸 Saratoga Springs | — | — | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/grid-solutions-graduate-engineer-2-gevernova-8b8ca79d?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **HNTB Corporation** | New Grad Engineer I: Rail &amp; Transit – Summer 2027 | 🇺🇸 New York City, NY | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/new-grad-engineer-i-rail-transit-summer-2027-hntb-corporation-bdecdbf2?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |

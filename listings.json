@@ -1,12 +1,12 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2026-12-30T06:33:45.691Z",
-		"hash": "8dfc00892370646de2b75514df9a099ed5e6790d9fb93e4f063567a8281b1474",
-		"open_total": 1271,
+		"generated_at": "2026-12-30T19:35:28.550Z",
+		"hash": "b98454317e85cbb65f113638ac6b65261f818955662d2edc81c1c8f8649b1511",
+		"open_total": 1272,
 		"regions": {
 			"us": {
-				"feed_count": 1271,
+				"feed_count": 1272,
 				"listed": 1000,
 				"closed": 155
 			}
@@ -1391,6 +1391,17 @@
 					"category": "marketing"
 				},
 				{
+					"slug": "founding-hardware-engineer-new-grad-early-career-talos-d11be76f",
+					"company": "Talos",
+					"title": "Founding Hardware Engineer (New Grad / Early Career)",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$80,000 – $120,000",
+					"posted": "2026-12-22",
+					"category": "engineering"
+				},
+				{
 					"slug": "new-grad-registered-nurse-residency-oncology-ascension-73ba75c6",
 					"company": "Ascension",
 					"title": "New Grad Registered Nurse Residency Oncology",
@@ -1408,17 +1419,6 @@
 					"city": "Austin, TX",
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "healthcare"
-				},
-				{
-					"slug": "uhc-registered-nurse-5s-ortho-neuro-day-0b49cc9f",
-					"company": "WVU Medicine",
-					"title": "UHC: Graduate Nurse, 5S (Ortho/Neuro) (Day)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "healthcare"
@@ -1694,6 +1694,17 @@
 					"city": "Richmond, VA",
 					"country_code": "US",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "healthcare"
+				},
+				{
+					"slug": "uhc-registered-nurse-5s-ortho-neuro-day-0b49cc9f",
+					"company": "WVU Medicine",
+					"title": "UHC: Graduate Nurse, 5S (Ortho/Neuro) (Day)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "healthcare"
@@ -3305,17 +3316,6 @@
 					"category": "healthcare"
 				},
 				{
-					"slug": "engineer-software-graduate-development-program-celestica-a819e4b7",
-					"company": "Celestica",
-					"title": "Engineer, Software - Graduate Development Program",
-					"city": "Austin, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-16",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "production-performance-analyst-industrial-graduate-program-ferrero-23bc2e03",
 					"company": "Ferrero",
 					"title": "Production Performance Analyst- Industrial Graduate Program (IGP)",
@@ -3325,6 +3325,17 @@
 					"salary": null,
 					"posted": "2026-12-16",
 					"category": "other"
+				},
+				{
+					"slug": "engineer-software-graduate-development-program-celestica-a819e4b7",
+					"company": "Celestica",
+					"title": "Engineer, Software - Graduate Development Program",
+					"city": "Austin, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "software-engineering"
 				},
 				{
 					"slug": "job-riedman-campus-medical-assistant-new-graduate-req-239406-c13be7fd",
@@ -4834,17 +4845,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "new-graduate-rn-16110ab0",
-					"company": "Fresenius Medical Care",
-					"title": "New Graduate RN",
-					"city": "Walsenburg, CO",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "healthcare"
-				},
-				{
 					"slug": "new-grad-service-upgrade-specialist-symbotic-llc-b9945d4f",
 					"company": "Symbotic LLC",
 					"title": "New Grad- Service Upgrade Specialist",
@@ -4994,6 +4994,17 @@
 					"city": null,
 					"country_code": "US",
 					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "healthcare"
+				},
+				{
+					"slug": "new-graduate-rn-16110ab0",
+					"company": "Fresenius Medical Care",
+					"title": "New Graduate RN",
+					"city": "Walsenburg, CO",
+					"country_code": "US",
+					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-11",
 					"category": "healthcare"
@@ -9861,17 +9872,6 @@
 					"category": "marketing"
 				},
 				{
-					"slug": "rn-new-grad-aberdeen-medical-center-full-time-25a0f92a",
-					"company": "Sanford",
-					"title": "RN New Grad - Aberdeen Medical Center - Full Time",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-20",
-					"category": "healthcare"
-				},
-				{
 					"slug": "early-career-pediatric-physical-therapist-no-nights-weekends-child-family-development-d4c824fe",
 					"company": "Child & Family Development",
 					"title": "Early Career Pediatric Physical Therapist | No Nights, Weekends Or Holidays",
@@ -9974,6 +9974,17 @@
 					"slug": "december-nurse-graduate-adult-acute-care-medsurg-7-south-c34ee82d",
 					"company": "University of Mississippi Medical Center",
 					"title": "December Nurse Graduate - Adult Acute Care - MedSurg - 7 South",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-20",
+					"category": "healthcare"
+				},
+				{
+					"slug": "rn-new-grad-aberdeen-medical-center-full-time-25a0f92a",
+					"company": "Sanford",
+					"title": "RN New Grad - Aberdeen Medical Center - Full Time",
 					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
@@ -11003,17 +11014,6 @@
 					"salary": null,
 					"posted": "2026-11-16",
 					"category": "healthcare"
-				},
-				{
-					"slug": "early-careers-strategy-consulting-graduate-54e799f6",
-					"company": "Aon",
-					"title": "Early Careers: Strategy Consulting Graduate",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$63,000 – $80,500",
-					"posted": "2026-11-16",
-					"category": "operations"
 				}
 			],
 			"closed": [
