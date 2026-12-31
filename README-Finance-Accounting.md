@@ -4,13 +4,15 @@
 
 💻 [Software, Data & AI](README-Software-Data-AI.md) · 🩺 [Nursing & Health](README-Nursing-Health.md) · 🔧 [Engineering](README-Engineering.md) · 💰 **Finance & Accounting** · ⚙️ [Business & Operations](README-Business-Operations.md) · 📣 [Marketing, Sales & Design](README-Marketing-Sales-Design.md) · 🗂 [Other](README-Other.md)
 
-15 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+17 open new graduate jobs in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Global Lending<br>Services** | 🆕 Financial Planning Specialist - December 2026 - May 2027 Grads | 🇺🇸 Greenville, SC | — | Hybrid | Dec 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-planning-specialist-december-2026-may-2027-grads-global-lending-services-85b7459d?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **WTW** | 🆕 Early Careers: Corporate Risk and Broking (CRB) Graduate Development Program Analyst – Mahoney Placement – Dallas - 2027 | 🇺🇸 Dallas, TX | — | Hybrid | Dec 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-careers-corporate-risk-and-broking-crb-graduate-wtw-e720aa78?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Gainwell<br>Technologies** | 🆕 Early Career Business Analyst - Medicaid Claims | 🇺🇸 Remote | $45k–64k | Remote | Dec 30 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/early-career-business-analyst-medicaid-claims-gainwell-technologies-486747e4?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
+| **Global Lending<br>Services** | Financial Planning Specialist - December 2026 - May 2027 Grads | 🇺🇸 Greenville, SC | — | Hybrid | Dec 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-planning-specialist-december-2026-may-2027-grads-global-lending-services-85b7459d?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Vista Wealth<br>Solutions** | Financial Advisor - Recent/Spring 2027 Graduates | 🇺🇸 Allentown, PA | — | Hybrid | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-advisor-recent-spring-2027-graduates-vista-wealth-solutions-04586f2d?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Fidelity** | Financial Services Representative, College Graduate - Dallas, TX | 🇺🇸 Dallas, TX | — | Remote | Dec 23 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-services-representative-college-graduate-dallas-tx-fidelity-ac90330b?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
 | **Howmet Aerospace** | Financial Analyst - CAMPUS HIRE | 🇺🇸 La Porte, IN | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-analyst-campus-hire-howmet-aerospace-4bc7a840?utm_source=github&utm_medium=readme&utm_campaign=new-grad-us) |
