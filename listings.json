@@ -1,20 +1,97 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/New-Grad-Jobs-US",
-		"generated_at": "2027-01-01T19:54:40.787Z",
-		"hash": "dc949d1db20746991fb04771465d079bfdf1a619c723583ad5c785d5ef4b54a6",
-		"open_total": 1255,
+		"generated_at": "2027-01-02T06:23:50.172Z",
+		"hash": "081f8b1e7514db63baa20a323915d31d7faed7cf7686ca2c3ea4a57e77c4b898",
+		"open_total": 1225,
 		"regions": {
 			"us": {
-				"feed_count": 1255,
+				"feed_count": 1225,
 				"listed": 1000,
-				"closed": 198
+				"closed": 214
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "nurse-residency-new-grad-rn-mayo-clinic-3a63fc62",
+					"company": "Mayo Clinic",
+					"title": "Nurse Residency - New Grad RN",
+					"city": "Rochester, MN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2027-01-01",
+					"category": "healthcare"
+				},
+				{
+					"slug": "nurse-residency-program-fort-washington-medical-center-adventist-healthcare-3f1b694a",
+					"company": "Adventist HealthCare",
+					"title": "Nurse Residency Program - Fort Washington Medical Center (Summer 2027)",
+					"city": "Fort Washington, MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2027-01-01",
+					"category": "healthcare"
+				},
+				{
+					"slug": "nurse-residency-program-rehab-rockville-summer-2027-adventist-healthcare-b9658e8b",
+					"company": "Adventist HealthCare",
+					"title": "Nurse Residency Program - Rehab Rockville (Summer 2027)",
+					"city": "Rockville, MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2027-01-01",
+					"category": "healthcare"
+				},
+				{
+					"slug": "nurse-residency-program-rehab-silver-spring-summer-2027-adventist-healthcare-92565780",
+					"company": "Adventist HealthCare",
+					"title": "Nurse Residency Program - Rehab Silver Spring (Summer 2027)",
+					"city": "Silver Spring, MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2027-01-01",
+					"category": "healthcare"
+				},
+				{
+					"slug": "nurse-residency-program-shady-grove-medical-center-summer-adventist-healthcare-d374fc7b",
+					"company": "Adventist HealthCare",
+					"title": "Nurse Residency Program - Shady Grove Medical Center (Summer 2027)",
+					"city": "Rockville, MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2027-01-01",
+					"category": "healthcare"
+				},
+				{
+					"slug": "nurse-residency-program-white-oak-medical-center-summer-2027-adventist-healthcare-6a166f2f",
+					"company": "Adventist HealthCare",
+					"title": "Nurse Residency Program - White Oak Medical Center (Summer 2027)",
+					"city": "Silver Spring, MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2027-01-01",
+					"category": "healthcare"
+				},
+				{
+					"slug": "graduate-nurse-stjude-4ed55784",
+					"company": "Stjude",
+					"title": "Graduate Nurse",
+					"city": "Memphis, TN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2027-01-01",
+					"category": "healthcare"
+				},
 				{
 					"slug": "early-careers-applied-ai-engineer-fortinet-bdb82dc6",
 					"company": "Fortinet",
@@ -588,17 +665,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "registered-nurse-new-graduate-surgical-inpatient-unit-6fbf065d",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "Registered Nurse New Graduate Surgical Inpatient Unit",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-29",
-					"category": "healthcare"
-				},
-				{
 					"slug": "new-college-grad-dry-etch-process-engineer-5877d8cd",
 					"company": "1580 Micron Memory Taiwan Co.",
 					"title": "New College Grad - Dry Etch Process Engineer",
@@ -608,17 +674,6 @@
 					"salary": null,
 					"posted": "2026-12-29",
 					"category": "engineering"
-				},
-				{
-					"slug": "registered-nurse-new-graduate-med-surg-unit-f2e94c91",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "Registered Nurse New Graduate Med/Surg Unit",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-29",
-					"category": "healthcare"
 				},
 				{
 					"slug": "early-careers-new-grad-sales-account-associate-chicago-ddc76547",
@@ -1015,17 +1070,6 @@
 					"salary": null,
 					"posted": "2026-12-28",
 					"category": "marketing"
-				},
-				{
-					"slug": "new-grad-registered-nurse-operating-room-sisters-of-charity-of-4f0aa76e",
-					"company": "Sisters of Charity of Leavenworth Health System Inc",
-					"title": "New Grad Registered Nurse Operating Room",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-28",
-					"category": "healthcare"
 				},
 				{
 					"slug": "impact-graduate-etss-s-p-global-1af42189",
@@ -1479,50 +1523,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "i-c-hardware-engineer-new-grad-westinghouse-electric-company-d16d1152",
-					"company": "Westinghouse Electric Company",
-					"title": "I&C Hardware Engineer - New Grad",
-					"city": "New Stanton, PA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$58,400 – $73,000",
-					"posted": "2026-12-23",
-					"category": "engineering"
-				},
-				{
-					"slug": "oncology-rn-inpatient-may-2027-new-grad-sanford-135adb3c",
-					"company": "Sanford",
-					"title": "Oncology RN Inpatient- May 2027 New Grad",
-					"city": "Bismarck, ND",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "healthcare"
-				},
-				{
-					"slug": "early-career-environmental-engineer-civil-engineer-geologist-plexus-scientific-corporation-3b3ec637",
-					"company": "Plexus Scientific Corporation",
-					"title": "Early Career Environmental Engineer, Civil Engineer, Geologist, or Chemist",
-					"city": "Alexandria, VA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "40,000 – 70,000 / year",
-					"posted": "2026-12-23",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-nurse-stepdown-ssm-health-businesses-6fd62a2a",
-					"company": "SSM Health Businesses",
-					"title": "Graduate Nurse - Stepdown",
-					"city": "St. Louis, MO",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "healthcare"
-				},
-				{
 					"slug": "graduate-nurse-behavioral-health-ssm-health-businesses-059e7327",
 					"company": "SSM Health Businesses",
 					"title": "Graduate Nurse - Behavioral Health",
@@ -1714,6 +1714,50 @@
 					"company": "Fresenius Medical Care",
 					"title": "New Graduate Nurse - RN",
 					"city": "Meridianville, AL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "healthcare"
+				},
+				{
+					"slug": "i-c-hardware-engineer-new-grad-westinghouse-electric-company-d16d1152",
+					"company": "Westinghouse Electric Company",
+					"title": "I&C Hardware Engineer - New Grad",
+					"city": "New Stanton, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$58,400 – $73,000",
+					"posted": "2026-12-23",
+					"category": "engineering"
+				},
+				{
+					"slug": "oncology-rn-inpatient-may-2027-new-grad-sanford-135adb3c",
+					"company": "Sanford",
+					"title": "Oncology RN Inpatient- May 2027 New Grad",
+					"city": "Bismarck, ND",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "healthcare"
+				},
+				{
+					"slug": "early-career-environmental-engineer-civil-engineer-geologist-plexus-scientific-corporation-3b3ec637",
+					"company": "Plexus Scientific Corporation",
+					"title": "Early Career Environmental Engineer, Civil Engineer, Geologist, or Chemist",
+					"city": "Alexandria, VA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "40,000 – 70,000 / year",
+					"posted": "2026-12-23",
+					"category": "engineering"
+				},
+				{
+					"slug": "graduate-nurse-stepdown-ssm-health-businesses-6fd62a2a",
+					"company": "SSM Health Businesses",
+					"title": "Graduate Nurse - Stepdown",
+					"city": "St. Louis, MO",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -2414,13 +2458,13 @@
 					"category": "operations"
 				},
 				{
-					"slug": "graduate-structural-engineer-2027-mott-macdonald-93e2cf74",
+					"slug": "graduate-civil-engineer-2027-mott-macdonald-73740b2c",
 					"company": "Mott MacDonald",
-					"title": "Graduate Structural Engineer - 2027",
-					"city": "Buffalo, NY",
+					"title": "Graduate Civil Engineer - 2027",
+					"city": "New York City, NY",
 					"country_code": "US",
 					"work_mode": "Hybrid",
-					"salary": "$75,000 – $84,000",
+					"salary": "$77,000 – $86,000",
 					"posted": "2026-12-20",
 					"category": "engineering"
 				},
@@ -2443,17 +2487,6 @@
 					"country_code": "US",
 					"work_mode": "Hybrid",
 					"salary": "$77,000 – $86,000",
-					"posted": "2026-12-20",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-civil-engineer-2027-mott-macdonald-7bbcca17",
-					"company": "Mott MacDonald",
-					"title": "Graduate Civil Engineer - 2027",
-					"city": "Iselin, NJ",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$75,000 – $84,000",
 					"posted": "2026-12-20",
 					"category": "engineering"
 				},
@@ -3272,28 +3305,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-tunnels-engineer-2027-mott-macdonald-16c25818",
-					"company": "Mott MacDonald",
-					"title": "Graduate Tunnels Engineer - 2027",
-					"city": "Westwood, MA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$76,000 – $85,000",
-					"posted": "2026-12-17",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-bim-specialist-2027-mott-macdonald-a9ca7753",
-					"company": "Mott MacDonald",
-					"title": "Graduate BIM Specialist - 2027",
-					"city": "Westwood, MA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$48,000 – $59,000",
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "research-engineer-graduate-privacy-innovation-lab-2027-start-tiktok-4636dda2",
 					"company": "TikTok",
 					"title": "Research Engineer Graduate (Privacy Innovation Lab) - 2027 Start (PhD)",
@@ -3303,17 +3314,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "engineering"
-				},
-				{
-					"slug": "billing-coordinator-early-career-program-june-2027-start-sidley-austin-046f27ba",
-					"company": "Sidley Austin",
-					"title": "Billing Coordinator - Early Career Program - June 2027 Start Date",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
 				},
 				{
 					"slug": "rnal-job-hyderabad-phoenix-aquila-india-ai-engineer-jr108949-497a6737",
@@ -3459,17 +3459,6 @@
 					"category": "operations"
 				},
 				{
-					"slug": "cyber-security-data-protection-engineer-new-or-recent-bmo-bank-n-a-03eec2e3",
-					"company": "BMO Bank N.A.",
-					"title": "Cyber Security Data Protection Engineer (New or Recent Graduate)",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "operations"
-				},
-				{
 					"slug": "manufacturing-ramp-engineer-new-college-graduate-gf-usllc-4070fd74",
 					"company": "GF USLLC",
 					"title": "Manufacturing Ramp Engineer (New College Graduate)",
@@ -3569,6 +3558,17 @@
 					"category": "engineering"
 				},
 				{
+					"slug": "billing-coordinator-early-career-program-june-2027-start-sidley-austin-046f27ba",
+					"company": "Sidley Austin",
+					"title": "Billing Coordinator - Early Career Program - June 2027 Start Date",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "finance"
+				},
+				{
 					"slug": "test-engineer-early-career-boeing-intelligence-analytics-89389bca",
 					"company": "Boeing Intelligence & Analytics, Inc. (BIA)",
 					"title": "Test Engineer - Early Career",
@@ -3598,17 +3598,6 @@
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-16",
-					"category": "operations"
-				},
-				{
-					"slug": "class-a-cdl-driver-home-weekends-regional-new-grads-welcome-j-rose-logistics-1256bc89",
-					"company": "J Rose Logistics",
-					"title": "Class A CDL Driver | Home Weekends Regional | New Grads Welcome",
-					"city": "Dallas, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$1,100 – $1,300 / week",
 					"posted": "2026-12-16",
 					"category": "operations"
 				},
@@ -4779,6 +4768,17 @@
 					"category": "engineering"
 				},
 				{
+					"slug": "graduate-structural-engineer-2027-mott-macdonald-c607b5d1",
+					"company": "Mott MacDonald",
+					"title": "Graduate Structural Engineer - 2027",
+					"city": "Seattle, WA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$81,000 – $90,000",
+					"posted": "2026-12-12",
+					"category": "engineering"
+				},
+				{
 					"slug": "software-engineer-new-grad-hedge-7d8f0157",
 					"company": "Hedge",
 					"title": "Software Engineer, New Grad",
@@ -5076,17 +5076,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-railways-engineer-2027-mott-macdonald-5370e663",
-					"company": "Mott MacDonald",
-					"title": "Graduate Railways Engineer - 2027",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "engineering"
-				},
-				{
 					"slug": "ai-software-engineer-early-careers-roku-83e4206b",
 					"company": "Roku",
 					"title": "AI Software Engineer, Early Careers",
@@ -5369,17 +5358,6 @@
 					"country_code": "US",
 					"work_mode": "Hybrid",
 					"salary": "$81,000 – $90,000",
-					"posted": "2026-12-10",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-electrical-engineer-2027-mott-macdonald-0c21a1a4",
-					"company": "Mott MacDonald",
-					"title": "Graduate Electrical Engineer- 2027",
-					"city": "The Woodlands, TX",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
 					"posted": "2026-12-10",
 					"category": "engineering"
 				},
@@ -6407,6 +6385,28 @@
 					"category": "engineering"
 				},
 				{
+					"slug": "umass-memorial-medical-center-rn-new-graduate-residency-ummhealth-b0222b54",
+					"company": "Ummhealth",
+					"title": "UMass Memorial Medical Center -RN New Graduate Residency Program- March 2027",
+					"city": "Worcester, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "healthcare"
+				},
+				{
+					"slug": "research-and-development-r-d-graduate-programme-data-astrazeneca-pharmaceuticals-lp-c0276d05",
+					"company": "AstraZeneca Pharmaceuticals LP Company",
+					"title": "Research and Development (R&D) Graduate programme – Data Sciences & AI – US - Gaithersburg, MD",
+					"city": "Gaithersburg, MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-07",
+					"category": "other"
+				},
+				{
 					"slug": "research-and-development-r-d-graduate-programme-data-astrazeneca-pharmaceuticals-lp-6839431b",
 					"company": "AstraZeneca Pharmaceuticals LP Company",
 					"title": "Research and Development (R&D) Graduate programme – Data Sciences & AI – US - Cambridge, MA",
@@ -6737,28 +6737,6 @@
 					"category": "healthcare"
 				},
 				{
-					"slug": "umass-memorial-medical-center-rn-new-graduate-residency-ummhealth-b0222b54",
-					"company": "Ummhealth",
-					"title": "UMass Memorial Medical Center -RN New Graduate Residency Program- March 2027",
-					"city": "Worcester, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-07",
-					"category": "healthcare"
-				},
-				{
-					"slug": "research-and-development-r-d-graduate-programme-data-astrazeneca-pharmaceuticals-lp-c0276d05",
-					"company": "AstraZeneca Pharmaceuticals LP Company",
-					"title": "Research and Development (R&D) Graduate programme – Data Sciences & AI – US - Gaithersburg, MD",
-					"city": "Gaithersburg, MD",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-07",
-					"category": "other"
-				},
-				{
 					"slug": "early-career-distribution-engineer-wsp-d9b3d9b5",
 					"company": "WSP",
 					"title": "Early Career Distribution Engineer",
@@ -6810,17 +6788,6 @@
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": "$65,000 – $75,000",
-					"posted": "2026-12-05",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-geotechnical-engineer-2027-mott-macdonald-7e192e16",
-					"company": "Mott MacDonald",
-					"title": "Graduate Geotechnical Engineer- 2027",
-					"city": "Los Angeles, CA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$79,000 – $88,000",
 					"posted": "2026-12-05",
 					"category": "engineering"
 				},
@@ -8123,6 +8090,39 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "product-marketing-ii-new-college-grad-gloucester-ma-0fb66cfc",
+					"company": "Applied Materials",
+					"title": "Product Marketing II New College Grad (Gloucester, MA)",
+					"city": "Gloucester, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$88,000 – $121,000",
+					"posted": "2026-12-01",
+					"category": "marketing"
+				},
+				{
+					"slug": "new-graduate-registered-nurse-rn-nurse-residency-program-29ba0dd3",
+					"company": "UVA Health",
+					"title": "New Graduate Registered Nurse (RN) - Nurse Residency Program Spring/Summer 2027- Main Medical Center, Charlottesville, VA",
+					"city": "Charlottesville, VA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$39.15",
+					"posted": "2026-12-01",
+					"category": "healthcare"
+				},
+				{
+					"slug": "software-engineer-agent-harnessing-new-grad-2027-a9d36fda",
+					"company": "Scout AI",
+					"title": "Software Engineer, Agent Harnessing (New Grad, 2027)",
+					"city": "Sunnyvale, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$135,000 – $190,000",
+					"posted": "2026-12-01",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "business-operations-strategy-project-manager-new-college-2933871f",
 					"company": "Applied Materials",
 					"title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
@@ -8286,39 +8286,6 @@
 					"salary": null,
 					"posted": "2026-12-01",
 					"category": "engineering"
-				},
-				{
-					"slug": "product-marketing-ii-new-college-grad-gloucester-ma-0fb66cfc",
-					"company": "Applied Materials",
-					"title": "Product Marketing II New College Grad (Gloucester, MA)",
-					"city": "Gloucester, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$88,000 – $121,000",
-					"posted": "2026-12-01",
-					"category": "marketing"
-				},
-				{
-					"slug": "new-graduate-registered-nurse-rn-nurse-residency-program-29ba0dd3",
-					"company": "UVA Health",
-					"title": "New Graduate Registered Nurse (RN) - Nurse Residency Program Spring/Summer 2027- Main Medical Center, Charlottesville, VA",
-					"city": "Charlottesville, VA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$39.15",
-					"posted": "2026-12-01",
-					"category": "healthcare"
-				},
-				{
-					"slug": "software-engineer-agent-harnessing-new-grad-2027-a9d36fda",
-					"company": "Scout AI",
-					"title": "Software Engineer, Agent Harnessing (New Grad, 2027)",
-					"city": "Sunnyvale, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$135,000 – $190,000",
-					"posted": "2026-12-01",
-					"category": "software-engineering"
 				},
 				{
 					"slug": "graduate-test-development-engineer-ff234e39",
@@ -8860,17 +8827,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "graduate-highways-engineer-2027-mott-macdonald-fecf4fd5",
-					"company": "Mott MacDonald",
-					"title": "Graduate Highways Engineer - 2027",
-					"city": "The Woodlands, TX",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-27",
-					"category": "engineering"
-				},
-				{
 					"slug": "new-grad-rn-resident-neurosciences-unit-ba18b4d9",
 					"company": "Cleveland Clinic",
 					"title": "New Grad RN Resident - Neurosciences Unit",
@@ -8904,28 +8860,6 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-construction-manager-2027-mott-macdonald-d239c34f",
-					"company": "Mott MacDonald",
-					"title": "Graduate Construction Manager- 2027",
-					"city": "Los Angeles, CA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$79,000 – $88,000",
-					"posted": "2026-11-26",
-					"category": "engineering"
-				},
-				{
-					"slug": "graduate-water-engineer-2027-mott-macdonald-c6ee411e",
-					"company": "Mott MacDonald",
-					"title": "Graduate Water Engineer- 2027",
-					"city": "The Woodlands, TX",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-11-26",
-					"category": "engineering"
-				},
-				{
 					"slug": "graduate-tunnels-engineer-2027-mott-macdonald-fad8ded0",
 					"company": "Mott MacDonald",
 					"title": "Graduate Tunnels Engineer- 2027",
@@ -8937,13 +8871,24 @@
 					"category": "engineering"
 				},
 				{
-					"slug": "graduate-environmental-scientist-2027-mott-macdonald-c74d7f2b",
+					"slug": "graduate-electrical-engineer-2027-mott-macdonald-d94ee032",
 					"company": "Mott MacDonald",
-					"title": "Graduate Environmental Scientist- 2027",
-					"city": "Austin, TX",
+					"title": "Graduate Electrical Engineer- 2027",
+					"city": "The Woodlands, TX",
 					"country_code": "US",
 					"work_mode": "Hybrid",
 					"salary": null,
+					"posted": "2026-11-26",
+					"category": "engineering"
+				},
+				{
+					"slug": "graduate-geotechnical-engineer-2027-mott-macdonald-d05dee81",
+					"company": "Mott MacDonald",
+					"title": "Graduate Geotechnical Engineer- 2027",
+					"city": "Los Angeles, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$79,000 – $88,000",
 					"posted": "2026-11-26",
 					"category": "engineering"
 				},
@@ -11014,9 +10959,256 @@
 					"salary": null,
 					"posted": "2026-11-17",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "electrical-engineering-new-graduate-las-vegas-nv-imeg-da421119",
+					"company": "IMEG",
+					"title": "Electrical Engineering New Graduate | Las Vegas, NV",
+					"city": "Las Vegas, NV",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-17",
+					"category": "engineering"
+				},
+				{
+					"slug": "mechanical-engineering-new-grad-las-vegas-nv-imeg-f5a13be9",
+					"company": "IMEG",
+					"title": "Mechanical Engineering New Grad | Las Vegas, NV",
+					"city": "Las Vegas, NV",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-17",
+					"category": "engineering"
+				},
+				{
+					"slug": "electrical-engineering-new-grad-san-francisco-ca-imeg-4c33a14d",
+					"company": "IMEG",
+					"title": "Electrical Engineering New Grad | San Francisco, CA",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-17",
+					"category": "engineering"
+				},
+				{
+					"slug": "2027-data-scientist-phd-early-career-safety-7ead0886",
+					"company": "Roblox",
+					"title": "[2027] Data Scientist - PhD Early Career - Safety",
+					"city": "San Mateo, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$185,860 – $221,380",
+					"posted": "2026-11-16",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "rn-graduate-pcu-nights-502cfc36",
+					"company": "Community Health Systems",
+					"title": "RN Graduate PCU Nights",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-16",
+					"category": "healthcare"
 				}
 			],
 			"closed": [
+				{
+					"slug": "registered-nurse-new-graduate-surgical-inpatient-unit-6fbf065d",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "Registered Nurse New Graduate Surgical Inpatient Unit",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "healthcare",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "registered-nurse-new-graduate-med-surg-unit-f2e94c91",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "Registered Nurse New Graduate Med/Surg Unit",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-29",
+					"category": "healthcare",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "new-grad-registered-nurse-operating-room-sisters-of-charity-of-4f0aa76e",
+					"company": "Sisters of Charity of Leavenworth Health System Inc",
+					"title": "New Grad Registered Nurse Operating Room",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "healthcare",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-structural-engineer-2027-mott-macdonald-93e2cf74",
+					"company": "Mott MacDonald",
+					"title": "Graduate Structural Engineer - 2027",
+					"city": "Buffalo, NY",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$75,000 – $84,000",
+					"posted": "2026-12-20",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-civil-engineer-2027-mott-macdonald-7bbcca17",
+					"company": "Mott MacDonald",
+					"title": "Graduate Civil Engineer - 2027",
+					"city": "Iselin, NJ",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$75,000 – $84,000",
+					"posted": "2026-12-20",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-tunnels-engineer-2027-mott-macdonald-16c25818",
+					"company": "Mott MacDonald",
+					"title": "Graduate Tunnels Engineer - 2027",
+					"city": "Westwood, MA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$76,000 – $85,000",
+					"posted": "2026-12-17",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-bim-specialist-2027-mott-macdonald-a9ca7753",
+					"company": "Mott MacDonald",
+					"title": "Graduate BIM Specialist - 2027",
+					"city": "Westwood, MA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$48,000 – $59,000",
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "cyber-security-data-protection-engineer-new-or-recent-bmo-bank-n-a-03eec2e3",
+					"company": "BMO Bank N.A.",
+					"title": "Cyber Security Data Protection Engineer (New or Recent Graduate)",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "operations",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "class-a-cdl-driver-home-weekends-regional-new-grads-welcome-j-rose-logistics-1256bc89",
+					"company": "J Rose Logistics",
+					"title": "Class A CDL Driver | Home Weekends Regional | New Grads Welcome",
+					"city": "Dallas, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$1,100 – $1,300 / week",
+					"posted": "2026-12-16",
+					"category": "operations",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-railways-engineer-2027-mott-macdonald-5370e663",
+					"company": "Mott MacDonald",
+					"title": "Graduate Railways Engineer - 2027",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-electrical-engineer-2027-mott-macdonald-0c21a1a4",
+					"company": "Mott MacDonald",
+					"title": "Graduate Electrical Engineer- 2027",
+					"city": "The Woodlands, TX",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-geotechnical-engineer-2027-mott-macdonald-7e192e16",
+					"company": "Mott MacDonald",
+					"title": "Graduate Geotechnical Engineer- 2027",
+					"city": "Los Angeles, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$79,000 – $88,000",
+					"posted": "2026-12-05",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-highways-engineer-2027-mott-macdonald-fecf4fd5",
+					"company": "Mott MacDonald",
+					"title": "Graduate Highways Engineer - 2027",
+					"city": "The Woodlands, TX",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-construction-manager-2027-mott-macdonald-d239c34f",
+					"company": "Mott MacDonald",
+					"title": "Graduate Construction Manager- 2027",
+					"city": "Los Angeles, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$79,000 – $88,000",
+					"posted": "2026-11-26",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-water-engineer-2027-mott-macdonald-c6ee411e",
+					"company": "Mott MacDonald",
+					"title": "Graduate Water Engineer- 2027",
+					"city": "The Woodlands, TX",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
+				{
+					"slug": "graduate-environmental-scientist-2027-mott-macdonald-c74d7f2b",
+					"company": "Mott MacDonald",
+					"title": "Graduate Environmental Scientist- 2027",
+					"city": "Austin, TX",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "engineering",
+					"closed_at": "2027-01-02"
+				},
 				{
 					"slug": "ni-rn-new-grad-mi3-ab-community-health-systems-420b7dce",
 					"company": "Community Health Systems",
